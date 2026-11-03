@@ -1,5 +1,12 @@
 import type { CityStay } from '../data/tripsService'
 
+export function formatKilometers(distanceKm: number): string {
+  return new Intl.NumberFormat('en-US', {
+    useGrouping: false,
+    maximumFractionDigits: 1,
+  }).format(distanceKm)
+}
+
 export function formatDate(date: string): string {
   return new Intl.DateTimeFormat('en-GB', {
     day: 'numeric',

@@ -9,6 +9,7 @@ import { PlacesVisited } from '../components/PlacesVisited'
 import { RunCards } from '../components/RunCards'
 import { TripCards } from '../components/TripCards'
 import { sortHikesByDate, sortRunsByDate, sortTripsByDate } from '../utils/collectionSorting'
+import { formatKilometers } from '../utils/dateFormatting'
 import { getAvailableReviewYears, getYearReviewData } from '../utils/yearReview'
 
 interface YearReviewPageProps {
@@ -80,8 +81,8 @@ export function YearReviewPage({ year, hikesResource, runsResource, tripsResourc
               { label: 'Trips', value: review.trips.length },
               { label: 'Countries', value: review.countries.length },
               { label: 'Cities', value: review.cities.length },
-              { label: 'Hiking distance', value: `${review.hikingDistanceKm.toLocaleString(undefined, { maximumFractionDigits: 1 })} km` },
-              { label: 'Running distance', value: `${review.runningDistanceKm.toLocaleString(undefined, { maximumFractionDigits: 1 })} km` },
+              { label: 'Hiking distance', value: `${formatKilometers(review.hikingDistanceKm)} km` },
+              { label: 'Running distance', value: `${formatKilometers(review.runningDistanceKm)} km` },
             ]}
           />
 
@@ -97,7 +98,7 @@ export function YearReviewPage({ year, hikesResource, runsResource, tripsResourc
             </YearReviewSection>
           )}
           {review.runs.length > 0 && (
-            <YearReviewSection kicker="Running" title="Races">
+            <YearReviewSection kicker="Running" title="Runs">
               <RunCards runs={sortRunsByDate(review.runs)} />
             </YearReviewSection>
           )}

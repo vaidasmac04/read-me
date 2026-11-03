@@ -1,13 +1,16 @@
+import type { ReactNode } from 'react'
 import type { CollectionStatistic } from '../utils/collectionStatistics'
 
 export function CollectionStatistics({
   label,
   heading,
   statistics,
+  children,
 }: {
   label: string
   heading?: string
   statistics: CollectionStatistic[]
+  children?: ReactNode
 }) {
   return (
     <section className="collection-statistics" aria-label={label}>
@@ -20,6 +23,7 @@ export function CollectionStatistics({
           </div>
         ))}
       </dl>
+      {children}
     </section>
   )
 }

@@ -1,7 +1,7 @@
 import type { Hike } from '../data/hikesService'
 import type { Run } from '../data/runsService'
 import type { Trip } from '../data/tripsService'
-import { formatDuration } from './dateFormatting'
+import { formatDuration, formatKilometers } from './dateFormatting'
 
 export interface CollectionStatistic {
   label: string
@@ -28,7 +28,7 @@ export function getHikeStatistics(hikes: Hike[]): CollectionStatistic[] {
 
   return [
     { label: 'Total hikes', value: hikes.length },
-    { label: 'Total distance', value: `${totalDistanceKm.toLocaleString(undefined, { maximumFractionDigits: 1 })} km` },
+    { label: 'Total distance', value: `${formatKilometers(totalDistanceKm)} km` },
   ]
 }
 
@@ -41,17 +41,17 @@ export function getLongestHikeStatistics(hikes: Hike[]): CollectionStatistic[] {
   return [{
     label: 'Longest hike',
     value: longestHike
-      ? `${longestHike.distanceKm.toLocaleString(undefined, { maximumFractionDigits: 1 })} km`
+      ? `${formatKilometers(longestHike.distanceKm)} km`
       : '—',
   }]
 }
 
-export function getRunStatistics(runs: Run[]): CollectionStatistic[] {
+export function getRunStatistics(runs: Run[], runLabel = 'runs'): CollectionStatistic[] {
   const totalDistanceKm = runs.reduce((total, run) => total + run.distanceKm, 0)
 
   return [
-    { label: 'Total runs', value: runs.length },
-    { label: 'Total distance', value: `${totalDistanceKm.toLocaleString(undefined, { maximumFractionDigits: 1 })} km` },
+    { label: `Total ${runLabel}`, value: runs.length },
+    { label: 'Total distance', value: `${formatKilometers(totalDistanceKm)} km` },
   ]
 }
 
@@ -67,8 +67,9 @@ export function getRunDistanceCounts(runs: Run[]): CollectionStatistic[] {
 }
 
 export function getRunBestResults(runs: Run[]): CollectionStatistic[] {
+  const raceRuns = runs.filter((run) => run.type === 'race')
   const bestResult = (matches: (run: Run) => boolean): string => {
-    const bestRun = runs
+    const bestRun = raceRuns
       .filter(matches)
       .reduce<Run | null>((best, run) => !best || run.durationSeconds < best.durationSeconds ? run : best, null)
 

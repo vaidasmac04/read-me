@@ -11,6 +11,7 @@ node_modules
 dist
 dist-ssr
 *.local
+/development/data/activities.csv
 
 # Editor directories and files
 .vscode/*

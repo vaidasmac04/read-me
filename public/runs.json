@@ -1,142 +1,2394 @@
 [
-	{
-		"name": "Rimi Vilniaus maratonas 2022",
-		"distanceName": null,
-		"date": "2022-09-11",
-		"distanceKm": 5,
-		"durationSeconds": 1584
-	},
-	{
-		"name": "Bėgimas „Vilkų takais“ 2023",
-		"distanceName": null,
-		"date": "2023-04-16",
-		"distanceKm": 5.2,
-		"durationSeconds": 1603
-	},
-	{
-		"name": "Vilnius 700 Pusmaratonis 2023",
-		"distanceName": null,
-		"date": "2023-05-27",
-		"distanceKm": 10,
-		"durationSeconds": 3292
-	},
-	{
-		"name": "Rimi Vilniaus Maratonas 2023",
-		"distanceName": null,
-		"date": "2023-09-10",
-		"distanceKm": 10,
-		"durationSeconds": 3058
-	},
-	{
-		"name": "XXXII tradicinis tarptautinis pagarbos bėgimas „Gyvybės ir Mirties keliu“",
-		"distanceName": null,
-		"date": "2024-01-14",
-		"distanceKm": 9,
-		"durationSeconds": 3155
-	},
-	{
-		"name": "Bėgimas „Vilkų takais“ 2024",
-		"distanceName": null,
-		"date": "2024-04-14",
-		"distanceKm": 5.2,
-		"durationSeconds": 1527
-	},
-	{
-		"name": "Maratonas „Vilniaus Tiltai“",
-		"distanceName": null,
-		"date": "2024-07-14",
-		"distanceKm": 10.6,
-		"durationSeconds": 2936
-	},
-	{
-		"name": "Rimi Vilniaus Maratonas 2024",
-		"distanceName": "Half Marathon",
-		"date": "2024-09-08",
-		"distanceKm": 21.0975,
-		"durationSeconds": 5962
-	},
-	{
-		"name": "Juozo Songailos bėgimas 2024",
-		"distanceName": null,
-		"date": "2024-09-15",
-		"distanceKm": 7,
-		"durationSeconds": 1893
-	},
-	{
-		"name": "Saulėtekio maratonas 2024",
-		"distanceName": null,
-		"date": "2024-12-01",
-		"distanceKm": 12.6,
-		"durationSeconds": 3471
-	},
-	{
-		"name": "XXXIII tradicinis tarptautinis pagarbos bėgimas „Gyvybės ir Mirties keliu“",
-		"distanceName": null,
-		"date": "2025-01-11",
-		"distanceKm": 9,
-		"durationSeconds": 2950
-	},
-	{
-		"name": "If Vilniaus Pusmaratonis 2025",
-		"distanceName": null,
-		"date": "2025-05-24",
-		"distanceKm": 5,
-		"durationSeconds": 1300
-	},
-	{
-		"name": "„Vytautas Birštono pusmaratonis“",
-		"distanceName": null,
-		"date": "2025-06-14",
-		"distanceKm": 10,
-		"durationSeconds": 2870
-	},
-	{
-		"name": "Juozo Songailos bėgimas 2025",
-		"distanceName": null,
-		"date": "2025-09-07",
-		"distanceKm": 7,
-		"durationSeconds": 1934
-	},
-	{
-		"name": "Swedbank Vilniaus maratonas 2025",
-		"distanceName": "Half Marathon",
-		"date": "2025-09-14",
-		"distanceKm": 21.0975,
-		"durationSeconds": 6198
-	},
-	{
-		"name": "Saulėtekio maratonas 2025",
-		"distanceName": null,
-		"date": "2025-12-14",
-		"distanceKm": 12.6,
-		"durationSeconds": 3664
-	},
-	{
-		"name": "XXXIV tradicinis tarptautinis pagarbos bėgimas „Gyvybės ir Mirties keliu“",
-		"distanceName": null,
-		"date": "2026-01-10",
-		"distanceKm": 9,
-		"durationSeconds": 2978
-	},
-	{
-		"name": "Bėgimas „Vilkų takais“ 2026",
-		"distanceName": null,
-		"date": "2026-04-18",
-		"distanceKm": 5.2,
-		"durationSeconds": 1288
-	},
-	{
-		"name": "Kauno Akropolio maratonas 2026",
-		"distanceName": "Marathon",
-		"date": "2026-04-26",
-		"distanceKm": 42.195,
-		"durationSeconds": 13197
-	},
-	{
-		"name": "Swedbank Vilniaus maratonas 2026",
-		"distanceName": "Half Marathon",
-		"date": "2026-09-13",
-		"distanceKm": 21.0975,
-		"durationSeconds": 6303
-	}
+  {
+    "name": null,
+    "distanceName": null,
+    "date": "2026-10-27",
+    "distanceKm": 10.15,
+    "durationSeconds": 4189,
+    "type": "training"
+  },
+  {
+    "name": null,
+    "distanceName": null,
+    "date": "2026-10-22",
+    "distanceKm": 10,
+    "durationSeconds": 4120,
+    "type": "training"
+  },
+  {
+    "name": null,
+    "distanceName": null,
+    "date": "2026-10-20",
+    "distanceKm": 10,
+    "durationSeconds": 3998,
+    "type": "training"
+  },
+  {
+    "name": null,
+    "distanceName": null,
+    "date": "2026-10-18",
+    "distanceKm": 16,
+    "durationSeconds": 5962,
+    "type": "training"
+  },
+  {
+    "name": null,
+    "distanceName": null,
+    "date": "2026-10-15",
+    "distanceKm": 10.21,
+    "durationSeconds": 3592,
+    "type": "training"
+  },
+  {
+    "name": null,
+    "distanceName": null,
+    "date": "2026-10-13",
+    "distanceKm": 10,
+    "durationSeconds": 3671,
+    "type": "training"
+  },
+  {
+    "name": null,
+    "distanceName": null,
+    "date": "2026-10-10",
+    "distanceKm": 10.25,
+    "durationSeconds": 3998,
+    "type": "training"
+  },
+  {
+    "name": null,
+    "distanceName": null,
+    "date": "2026-10-08",
+    "distanceKm": 10.7,
+    "durationSeconds": 4225,
+    "type": "training"
+  },
+  {
+    "name": null,
+    "distanceName": null,
+    "date": "2026-10-06",
+    "distanceKm": 10,
+    "durationSeconds": 3850,
+    "type": "training"
+  },
+  {
+    "name": null,
+    "distanceName": null,
+    "date": "2026-10-01",
+    "distanceKm": 8.12,
+    "durationSeconds": 3243,
+    "type": "training"
+  },
+  {
+    "name": null,
+    "distanceName": null,
+    "date": "2026-09-29",
+    "distanceKm": 10.35,
+    "durationSeconds": 3621,
+    "type": "training"
+  },
+  {
+    "name": null,
+    "distanceName": null,
+    "date": "2026-09-17",
+    "distanceKm": 10,
+    "durationSeconds": 4077,
+    "type": "training"
+  },
+  {
+    "name": "Swedbank Vilniaus maratonas 2026",
+    "distanceName": "Half Marathon",
+    "date": "2026-09-13",
+    "distanceKm": 21.0975,
+    "durationSeconds": 6303,
+    "type": "race"
+  },
+  {
+    "name": null,
+    "distanceName": null,
+    "date": "2026-09-08",
+    "distanceKm": 8.39,
+    "durationSeconds": 3361,
+    "type": "training"
+  },
+  {
+    "name": null,
+    "distanceName": null,
+    "date": "2026-09-06",
+    "distanceKm": 10,
+    "durationSeconds": 3685,
+    "type": "training"
+  },
+  {
+    "name": null,
+    "distanceName": null,
+    "date": "2026-09-04",
+    "distanceKm": 6,
+    "durationSeconds": 2283,
+    "type": "training"
+  },
+  {
+    "name": null,
+    "distanceName": null,
+    "date": "2026-09-01",
+    "distanceKm": 12.75,
+    "durationSeconds": 4255,
+    "type": "training"
+  },
+  {
+    "name": null,
+    "distanceName": null,
+    "date": "2026-08-02",
+    "distanceKm": 5,
+    "durationSeconds": 1601,
+    "type": "training"
+  },
+  {
+    "name": null,
+    "distanceName": null,
+    "date": "2026-07-30",
+    "distanceKm": 7.46,
+    "durationSeconds": 2695,
+    "type": "training"
+  },
+  {
+    "name": null,
+    "distanceName": null,
+    "date": "2026-07-27",
+    "distanceKm": 10,
+    "durationSeconds": 3374,
+    "type": "training"
+  },
+  {
+    "name": null,
+    "distanceName": null,
+    "date": "2026-07-14",
+    "distanceKm": 6.8,
+    "durationSeconds": 2302,
+    "type": "training"
+  },
+  {
+    "name": null,
+    "distanceName": null,
+    "date": "2026-07-09",
+    "distanceKm": 10,
+    "durationSeconds": 3581,
+    "type": "training"
+  },
+  {
+    "name": null,
+    "distanceName": null,
+    "date": "2026-06-20",
+    "distanceKm": 10,
+    "durationSeconds": 3367,
+    "type": "training"
+  },
+  {
+    "name": null,
+    "distanceName": null,
+    "date": "2026-06-17",
+    "distanceKm": 10,
+    "durationSeconds": 3296,
+    "type": "training"
+  },
+  {
+    "name": null,
+    "distanceName": null,
+    "date": "2026-06-09",
+    "distanceKm": 12.01,
+    "durationSeconds": 4688,
+    "type": "training"
+  },
+  {
+    "name": null,
+    "distanceName": null,
+    "date": "2026-06-07",
+    "distanceKm": 12.04,
+    "durationSeconds": 4046,
+    "type": "training"
+  },
+  {
+    "name": null,
+    "distanceName": null,
+    "date": "2026-06-04",
+    "distanceKm": 4.5,
+    "durationSeconds": 1367,
+    "type": "training"
+  },
+  {
+    "name": null,
+    "distanceName": null,
+    "date": "2026-05-28",
+    "distanceKm": 10,
+    "durationSeconds": 3268,
+    "type": "training"
+  },
+  {
+    "name": null,
+    "distanceName": null,
+    "date": "2026-05-19",
+    "distanceKm": 10.24,
+    "durationSeconds": 3379,
+    "type": "training"
+  },
+  {
+    "name": null,
+    "distanceName": null,
+    "date": "2026-05-14",
+    "distanceKm": 1.58,
+    "durationSeconds": 471,
+    "type": "training"
+  },
+  {
+    "name": null,
+    "distanceName": null,
+    "date": "2026-05-14",
+    "distanceKm": 2.56,
+    "durationSeconds": 864,
+    "type": "training"
+  },
+  {
+    "name": null,
+    "distanceName": null,
+    "date": "2026-05-12",
+    "distanceKm": 10.01,
+    "durationSeconds": 3118,
+    "type": "training"
+  },
+  {
+    "name": null,
+    "distanceName": null,
+    "date": "2026-05-05",
+    "distanceKm": 12.15,
+    "durationSeconds": 4065,
+    "type": "training"
+  },
+  {
+    "name": null,
+    "distanceName": null,
+    "date": "2026-05-04",
+    "distanceKm": 5,
+    "durationSeconds": 1680,
+    "type": "training"
+  },
+  {
+    "name": null,
+    "distanceName": null,
+    "date": "2026-05-04",
+    "distanceKm": 2.3,
+    "durationSeconds": 779,
+    "type": "training"
+  },
+  {
+    "name": "Kauno Akropolio maratonas 2026",
+    "distanceName": "Marathon",
+    "date": "2026-04-26",
+    "distanceKm": 42.195,
+    "durationSeconds": 13197,
+    "type": "race"
+  },
+  {
+    "name": null,
+    "distanceName": null,
+    "date": "2026-04-21",
+    "distanceKm": 14.4,
+    "durationSeconds": 5119,
+    "type": "training"
+  },
+  {
+    "name": "Bėgimas „Vilkų takais“ 2026",
+    "distanceName": null,
+    "date": "2026-04-18",
+    "distanceKm": 5.2,
+    "durationSeconds": 1288,
+    "type": "race"
+  },
+  {
+    "name": null,
+    "distanceName": null,
+    "date": "2026-04-16",
+    "distanceKm": 10,
+    "durationSeconds": 3529,
+    "type": "training"
+  },
+  {
+    "name": null,
+    "distanceName": null,
+    "date": "2026-04-15",
+    "distanceKm": 8,
+    "durationSeconds": 2889,
+    "type": "training"
+  },
+  {
+    "name": null,
+    "distanceName": null,
+    "date": "2026-04-14",
+    "distanceKm": 9,
+    "durationSeconds": 3235,
+    "type": "training"
+  },
+  {
+    "name": null,
+    "distanceName": null,
+    "date": "2026-04-09",
+    "distanceKm": 16.01,
+    "durationSeconds": 5396,
+    "type": "training"
+  },
+  {
+    "name": null,
+    "distanceName": null,
+    "date": "2026-04-07",
+    "distanceKm": 9.01,
+    "durationSeconds": 2642,
+    "type": "training"
+  },
+  {
+    "name": null,
+    "distanceName": null,
+    "date": "2026-04-06",
+    "distanceKm": 10.18,
+    "durationSeconds": 3560,
+    "type": "training"
+  },
+  {
+    "name": null,
+    "distanceName": null,
+    "date": "2026-04-03",
+    "distanceKm": 9,
+    "durationSeconds": 3280,
+    "type": "training"
+  },
+  {
+    "name": null,
+    "distanceName": null,
+    "date": "2026-04-02",
+    "distanceKm": 10,
+    "durationSeconds": 3054,
+    "type": "training"
+  },
+  {
+    "name": null,
+    "distanceName": null,
+    "date": "2026-03-31",
+    "distanceKm": 24,
+    "durationSeconds": 8596,
+    "type": "training"
+  },
+  {
+    "name": null,
+    "distanceName": null,
+    "date": "2026-03-30",
+    "distanceKm": 10.74,
+    "durationSeconds": 3862,
+    "type": "training"
+  },
+  {
+    "name": null,
+    "distanceName": null,
+    "date": "2026-03-28",
+    "distanceKm": 22.5,
+    "durationSeconds": 7757,
+    "type": "training"
+  },
+  {
+    "name": null,
+    "distanceName": null,
+    "date": "2026-03-27",
+    "distanceKm": 10.54,
+    "durationSeconds": 3713,
+    "type": "training"
+  },
+  {
+    "name": null,
+    "distanceName": null,
+    "date": "2026-03-24",
+    "distanceKm": 16.56,
+    "durationSeconds": 5588,
+    "type": "training"
+  },
+  {
+    "name": null,
+    "distanceName": null,
+    "date": "2026-03-22",
+    "distanceKm": 32,
+    "durationSeconds": 10279,
+    "type": "training"
+  },
+  {
+    "name": null,
+    "distanceName": null,
+    "date": "2026-03-20",
+    "distanceKm": 10,
+    "durationSeconds": 3480,
+    "type": "training"
+  },
+  {
+    "name": null,
+    "distanceName": null,
+    "date": "2026-03-19",
+    "distanceKm": 11.83,
+    "durationSeconds": 4215,
+    "type": "training"
+  },
+  {
+    "name": null,
+    "distanceName": null,
+    "date": "2026-03-17",
+    "distanceKm": 16.51,
+    "durationSeconds": 5559,
+    "type": "training"
+  },
+  {
+    "name": null,
+    "distanceName": null,
+    "date": "2026-03-15",
+    "distanceKm": 28,
+    "durationSeconds": 9589,
+    "type": "training"
+  },
+  {
+    "name": null,
+    "distanceName": null,
+    "date": "2026-03-14",
+    "distanceKm": 10.5,
+    "durationSeconds": 3981,
+    "type": "training"
+  },
+  {
+    "name": null,
+    "distanceName": null,
+    "date": "2026-03-12",
+    "distanceKm": 16.55,
+    "durationSeconds": 6152,
+    "type": "training"
+  },
+  {
+    "name": null,
+    "distanceName": null,
+    "date": "2026-03-10",
+    "distanceKm": 16.3,
+    "durationSeconds": 5746,
+    "type": "training"
+  },
+  {
+    "name": null,
+    "distanceName": null,
+    "date": "2026-03-08",
+    "distanceKm": 27,
+    "durationSeconds": 9412,
+    "type": "training"
+  },
+  {
+    "name": null,
+    "distanceName": null,
+    "date": "2026-03-06",
+    "distanceKm": 10.44,
+    "durationSeconds": 3946,
+    "type": "training"
+  },
+  {
+    "name": null,
+    "distanceName": null,
+    "date": "2026-03-05",
+    "distanceKm": 12.01,
+    "durationSeconds": 3649,
+    "type": "training"
+  },
+  {
+    "name": null,
+    "distanceName": null,
+    "date": "2026-03-03",
+    "distanceKm": 15,
+    "durationSeconds": 5496,
+    "type": "training"
+  },
+  {
+    "name": null,
+    "distanceName": null,
+    "date": "2026-03-02",
+    "distanceKm": 11.4,
+    "durationSeconds": 4237,
+    "type": "training"
+  },
+  {
+    "name": null,
+    "distanceName": null,
+    "date": "2026-02-12",
+    "distanceKm": 10.02,
+    "durationSeconds": 2965,
+    "type": "training"
+  },
+  {
+    "name": null,
+    "distanceName": null,
+    "date": "2026-02-10",
+    "distanceKm": 7.61,
+    "durationSeconds": 2894,
+    "type": "training"
+  },
+  {
+    "name": null,
+    "distanceName": null,
+    "date": "2026-02-09",
+    "distanceKm": 10.61,
+    "durationSeconds": 4001,
+    "type": "training"
+  },
+  {
+    "name": null,
+    "distanceName": null,
+    "date": "2026-02-06",
+    "distanceKm": 10.02,
+    "durationSeconds": 3863,
+    "type": "training"
+  },
+  {
+    "name": null,
+    "distanceName": null,
+    "date": "2026-01-30",
+    "distanceKm": 15.28,
+    "durationSeconds": 5169,
+    "type": "training"
+  },
+  {
+    "name": null,
+    "distanceName": null,
+    "date": "2026-01-28",
+    "distanceKm": 8.01,
+    "durationSeconds": 2632,
+    "type": "training"
+  },
+  {
+    "name": null,
+    "distanceName": null,
+    "date": "2026-01-27",
+    "distanceKm": 12,
+    "durationSeconds": 4456,
+    "type": "training"
+  },
+  {
+    "name": null,
+    "distanceName": null,
+    "date": "2026-01-25",
+    "distanceKm": 11.37,
+    "durationSeconds": 3706,
+    "type": "training"
+  },
+  {
+    "name": null,
+    "distanceName": null,
+    "date": "2026-01-23",
+    "distanceKm": 11.15,
+    "durationSeconds": 3763,
+    "type": "training"
+  },
+  {
+    "name": null,
+    "distanceName": null,
+    "date": "2026-01-20",
+    "distanceKm": 11,
+    "durationSeconds": 3404,
+    "type": "training"
+  },
+  {
+    "name": null,
+    "distanceName": null,
+    "date": "2026-01-19",
+    "distanceKm": 11.2,
+    "durationSeconds": 3771,
+    "type": "training"
+  },
+  {
+    "name": null,
+    "distanceName": null,
+    "date": "2026-01-15",
+    "distanceKm": 12.06,
+    "durationSeconds": 4272,
+    "type": "training"
+  },
+  {
+    "name": null,
+    "distanceName": null,
+    "date": "2026-01-14",
+    "distanceKm": 9.1,
+    "durationSeconds": 2939,
+    "type": "training"
+  },
+  {
+    "name": null,
+    "distanceName": null,
+    "date": "2026-01-13",
+    "distanceKm": 11,
+    "durationSeconds": 4396,
+    "type": "training"
+  },
+  {
+    "name": null,
+    "distanceName": null,
+    "date": "2026-01-11",
+    "distanceKm": 5.01,
+    "durationSeconds": 2090,
+    "type": "training"
+  },
+  {
+    "name": "XXXIV tradicinis tarptautinis pagarbos bėgimas „Gyvybės ir Mirties keliu“",
+    "distanceName": null,
+    "date": "2026-01-10",
+    "distanceKm": 9,
+    "durationSeconds": 2978,
+    "type": "race"
+  },
+  {
+    "name": null,
+    "distanceName": null,
+    "date": "2026-01-09",
+    "distanceKm": 10.78,
+    "durationSeconds": 4090,
+    "type": "training"
+  },
+  {
+    "name": null,
+    "distanceName": null,
+    "date": "2026-01-08",
+    "distanceKm": 8.01,
+    "durationSeconds": 2645,
+    "type": "training"
+  },
+  {
+    "name": null,
+    "distanceName": null,
+    "date": "2026-01-06",
+    "distanceKm": 10.67,
+    "durationSeconds": 4124,
+    "type": "training"
+  },
+  {
+    "name": null,
+    "distanceName": null,
+    "date": "2026-01-03",
+    "distanceKm": 22,
+    "durationSeconds": 6942,
+    "type": "training"
+  },
+  {
+    "name": null,
+    "distanceName": null,
+    "date": "2025-12-26",
+    "distanceKm": 6.28,
+    "durationSeconds": 1958,
+    "type": "training"
+  },
+  {
+    "name": null,
+    "distanceName": null,
+    "date": "2025-12-24",
+    "distanceKm": 10.27,
+    "durationSeconds": 3154,
+    "type": "training"
+  },
+  {
+    "name": null,
+    "distanceName": null,
+    "date": "2025-12-18",
+    "distanceKm": 10.02,
+    "durationSeconds": 3413,
+    "type": "training"
+  },
+  {
+    "name": null,
+    "distanceName": null,
+    "date": "2025-12-16",
+    "distanceKm": 10.25,
+    "durationSeconds": 3803,
+    "type": "training"
+  },
+  {
+    "name": "Saulėtekio maratonas 2025",
+    "distanceName": null,
+    "date": "2025-12-14",
+    "distanceKm": 12.6,
+    "durationSeconds": 3664,
+    "type": "race"
+  },
+  {
+    "name": null,
+    "distanceName": null,
+    "date": "2025-12-14",
+    "distanceKm": 2.61,
+    "durationSeconds": 827,
+    "type": "training"
+  },
+  {
+    "name": null,
+    "distanceName": null,
+    "date": "2025-12-10",
+    "distanceKm": 6.4,
+    "durationSeconds": 1864,
+    "type": "training"
+  },
+  {
+    "name": null,
+    "distanceName": null,
+    "date": "2025-12-04",
+    "distanceKm": 10.24,
+    "durationSeconds": 3452,
+    "type": "training"
+  },
+  {
+    "name": null,
+    "distanceName": null,
+    "date": "2025-12-02",
+    "distanceKm": 9.16,
+    "durationSeconds": 3497,
+    "type": "training"
+  },
+  {
+    "name": null,
+    "distanceName": null,
+    "date": "2025-11-27",
+    "distanceKm": 10.17,
+    "durationSeconds": 3564,
+    "type": "training"
+  },
+  {
+    "name": null,
+    "distanceName": null,
+    "date": "2025-11-24",
+    "distanceKm": 7.01,
+    "durationSeconds": 2038,
+    "type": "training"
+  },
+  {
+    "name": null,
+    "distanceName": null,
+    "date": "2025-11-23",
+    "distanceKm": 10.44,
+    "durationSeconds": 3206,
+    "type": "training"
+  },
+  {
+    "name": null,
+    "distanceName": null,
+    "date": "2025-11-20",
+    "distanceKm": 10.01,
+    "durationSeconds": 3475,
+    "type": "training"
+  },
+  {
+    "name": null,
+    "distanceName": null,
+    "date": "2025-11-14",
+    "distanceKm": 10,
+    "durationSeconds": 3522,
+    "type": "training"
+  },
+  {
+    "name": null,
+    "distanceName": null,
+    "date": "2025-11-12",
+    "distanceKm": 10.1,
+    "durationSeconds": 3627,
+    "type": "training"
+  },
+  {
+    "name": null,
+    "distanceName": null,
+    "date": "2025-11-09",
+    "distanceKm": 10,
+    "durationSeconds": 3489,
+    "type": "training"
+  },
+  {
+    "name": null,
+    "distanceName": null,
+    "date": "2025-11-04",
+    "distanceKm": 10.73,
+    "durationSeconds": 3652,
+    "type": "training"
+  },
+  {
+    "name": null,
+    "distanceName": null,
+    "date": "2025-10-23",
+    "distanceKm": 5,
+    "durationSeconds": 1362,
+    "type": "training"
+  },
+  {
+    "name": null,
+    "distanceName": null,
+    "date": "2025-10-22",
+    "distanceKm": 10.05,
+    "durationSeconds": 3452,
+    "type": "training"
+  },
+  {
+    "name": null,
+    "distanceName": null,
+    "date": "2025-10-20",
+    "distanceKm": 15,
+    "durationSeconds": 5136,
+    "type": "training"
+  },
+  {
+    "name": null,
+    "distanceName": null,
+    "date": "2025-10-18",
+    "distanceKm": 11.5,
+    "durationSeconds": 3651,
+    "type": "training"
+  },
+  {
+    "name": null,
+    "distanceName": null,
+    "date": "2025-10-16",
+    "distanceKm": 10,
+    "durationSeconds": 3597,
+    "type": "training"
+  },
+  {
+    "name": null,
+    "distanceName": null,
+    "date": "2025-10-14",
+    "distanceKm": 9,
+    "durationSeconds": 2944,
+    "type": "training"
+  },
+  {
+    "name": null,
+    "distanceName": null,
+    "date": "2025-10-12",
+    "distanceKm": 12,
+    "durationSeconds": 3941,
+    "type": "training"
+  },
+  {
+    "name": null,
+    "distanceName": null,
+    "date": "2025-10-10",
+    "distanceKm": 8.19,
+    "durationSeconds": 3144,
+    "type": "training"
+  },
+  {
+    "name": null,
+    "distanceName": null,
+    "date": "2025-10-07",
+    "distanceKm": 11.17,
+    "durationSeconds": 3938,
+    "type": "training"
+  },
+  {
+    "name": "Swedbank Vilniaus maratonas 2025",
+    "distanceName": "Half Marathon",
+    "date": "2025-09-14",
+    "distanceKm": 21.0975,
+    "durationSeconds": 6198,
+    "type": "race"
+  },
+  {
+    "name": null,
+    "distanceName": null,
+    "date": "2025-09-09",
+    "distanceKm": 6,
+    "durationSeconds": 2371,
+    "type": "training"
+  },
+  {
+    "name": "Juozo Songailos bėgimas 2025",
+    "distanceName": null,
+    "date": "2025-09-07",
+    "distanceKm": 7,
+    "durationSeconds": 1934,
+    "type": "race"
+  },
+  {
+    "name": null,
+    "distanceName": null,
+    "date": "2025-09-02",
+    "distanceKm": 11.62,
+    "durationSeconds": 3856,
+    "type": "training"
+  },
+  {
+    "name": null,
+    "distanceName": null,
+    "date": "2025-08-31",
+    "distanceKm": 15.18,
+    "durationSeconds": 4885,
+    "type": "training"
+  },
+  {
+    "name": null,
+    "distanceName": null,
+    "date": "2025-08-29",
+    "distanceKm": 9.02,
+    "durationSeconds": 2964,
+    "type": "training"
+  },
+  {
+    "name": null,
+    "distanceName": null,
+    "date": "2025-08-26",
+    "distanceKm": 5.87,
+    "durationSeconds": 2154,
+    "type": "training"
+  },
+  {
+    "name": null,
+    "distanceName": null,
+    "date": "2025-08-26",
+    "distanceKm": 6.68,
+    "durationSeconds": 1922,
+    "type": "training"
+  },
+  {
+    "name": null,
+    "distanceName": null,
+    "date": "2025-08-26",
+    "distanceKm": 5,
+    "durationSeconds": 1673,
+    "type": "training"
+  },
+  {
+    "name": null,
+    "distanceName": null,
+    "date": "2025-08-22",
+    "distanceKm": 7.01,
+    "durationSeconds": 2519,
+    "type": "training"
+  },
+  {
+    "name": null,
+    "distanceName": null,
+    "date": "2025-08-19",
+    "distanceKm": 2.34,
+    "durationSeconds": 1090,
+    "type": "training"
+  },
+  {
+    "name": null,
+    "distanceName": null,
+    "date": "2025-08-19",
+    "distanceKm": 5.89,
+    "durationSeconds": 2361,
+    "type": "training"
+  },
+  {
+    "name": null,
+    "distanceName": null,
+    "date": "2025-08-19",
+    "distanceKm": 3.34,
+    "durationSeconds": 1242,
+    "type": "training"
+  },
+  {
+    "name": null,
+    "distanceName": null,
+    "date": "2025-08-15",
+    "distanceKm": 21.5,
+    "durationSeconds": 7388,
+    "type": "training"
+  },
+  {
+    "name": null,
+    "distanceName": null,
+    "date": "2025-08-12",
+    "distanceKm": 3.12,
+    "durationSeconds": 1035,
+    "type": "training"
+  },
+  {
+    "name": null,
+    "distanceName": null,
+    "date": "2025-08-12",
+    "distanceKm": 5.26,
+    "durationSeconds": 1263,
+    "type": "training"
+  },
+  {
+    "name": null,
+    "distanceName": null,
+    "date": "2025-08-12",
+    "distanceKm": 3.31,
+    "durationSeconds": 1279,
+    "type": "training"
+  },
+  {
+    "name": null,
+    "distanceName": null,
+    "date": "2025-08-05",
+    "distanceKm": 3.24,
+    "durationSeconds": 1168,
+    "type": "training"
+  },
+  {
+    "name": null,
+    "distanceName": null,
+    "date": "2025-08-05",
+    "distanceKm": 5.1,
+    "durationSeconds": 1611,
+    "type": "training"
+  },
+  {
+    "name": null,
+    "distanceName": null,
+    "date": "2025-08-05",
+    "distanceKm": 3.28,
+    "durationSeconds": 1194,
+    "type": "training"
+  },
+  {
+    "name": null,
+    "distanceName": null,
+    "date": "2025-08-02",
+    "distanceKm": 12.92,
+    "durationSeconds": 4215,
+    "type": "training"
+  },
+  {
+    "name": null,
+    "distanceName": null,
+    "date": "2025-07-29",
+    "distanceKm": 5,
+    "durationSeconds": 1858,
+    "type": "training"
+  },
+  {
+    "name": null,
+    "distanceName": null,
+    "date": "2025-07-29",
+    "distanceKm": 6,
+    "durationSeconds": 1879,
+    "type": "training"
+  },
+  {
+    "name": null,
+    "distanceName": null,
+    "date": "2025-07-29",
+    "distanceKm": 5,
+    "durationSeconds": 1717,
+    "type": "training"
+  },
+  {
+    "name": null,
+    "distanceName": null,
+    "date": "2025-07-22",
+    "distanceKm": 3.14,
+    "durationSeconds": 1213,
+    "type": "training"
+  },
+  {
+    "name": null,
+    "distanceName": null,
+    "date": "2025-07-22",
+    "distanceKm": 3.79,
+    "durationSeconds": 1209,
+    "type": "training"
+  },
+  {
+    "name": null,
+    "distanceName": null,
+    "date": "2025-07-22",
+    "distanceKm": 3.74,
+    "durationSeconds": 1347,
+    "type": "training"
+  },
+  {
+    "name": null,
+    "distanceName": null,
+    "date": "2025-07-20",
+    "distanceKm": 15,
+    "durationSeconds": 5235,
+    "type": "training"
+  },
+  {
+    "name": null,
+    "distanceName": null,
+    "date": "2025-07-15",
+    "distanceKm": 3.02,
+    "durationSeconds": 1035,
+    "type": "training"
+  },
+  {
+    "name": null,
+    "distanceName": null,
+    "date": "2025-07-15",
+    "distanceKm": 4.98,
+    "durationSeconds": 1537,
+    "type": "training"
+  },
+  {
+    "name": null,
+    "distanceName": null,
+    "date": "2025-07-15",
+    "distanceKm": 3.65,
+    "durationSeconds": 1312,
+    "type": "training"
+  },
+  {
+    "name": null,
+    "distanceName": null,
+    "date": "2025-07-01",
+    "distanceKm": 5,
+    "durationSeconds": 1994,
+    "type": "training"
+  },
+  {
+    "name": null,
+    "distanceName": null,
+    "date": "2025-07-01",
+    "distanceKm": 5,
+    "durationSeconds": 1821,
+    "type": "training"
+  },
+  {
+    "name": null,
+    "distanceName": null,
+    "date": "2025-06-30",
+    "distanceKm": 5.01,
+    "durationSeconds": 1626,
+    "type": "training"
+  },
+  {
+    "name": null,
+    "distanceName": null,
+    "date": "2025-06-16",
+    "distanceKm": 5,
+    "durationSeconds": 1613,
+    "type": "training"
+  },
+  {
+    "name": "„Vytautas Birštono pusmaratonis“",
+    "distanceName": null,
+    "date": "2025-06-14",
+    "distanceKm": 10,
+    "durationSeconds": 2870,
+    "type": "race"
+  },
+  {
+    "name": null,
+    "distanceName": null,
+    "date": "2025-06-10",
+    "distanceKm": 2.32,
+    "durationSeconds": 881,
+    "type": "training"
+  },
+  {
+    "name": null,
+    "distanceName": null,
+    "date": "2025-06-10",
+    "distanceKm": 3.81,
+    "durationSeconds": 1700,
+    "type": "training"
+  },
+  {
+    "name": null,
+    "distanceName": null,
+    "date": "2025-06-10",
+    "distanceKm": 3.44,
+    "durationSeconds": 1277,
+    "type": "training"
+  },
+  {
+    "name": null,
+    "distanceName": null,
+    "date": "2025-06-08",
+    "distanceKm": 15,
+    "durationSeconds": 5242,
+    "type": "training"
+  },
+  {
+    "name": null,
+    "distanceName": null,
+    "date": "2025-06-05",
+    "distanceKm": 7,
+    "durationSeconds": 2804,
+    "type": "training"
+  },
+  {
+    "name": null,
+    "distanceName": null,
+    "date": "2025-06-03",
+    "distanceKm": 3.22,
+    "durationSeconds": 1089,
+    "type": "training"
+  },
+  {
+    "name": null,
+    "distanceName": null,
+    "date": "2025-06-03",
+    "distanceKm": 3.33,
+    "durationSeconds": 1258,
+    "type": "training"
+  },
+  {
+    "name": null,
+    "distanceName": null,
+    "date": "2025-06-01",
+    "distanceKm": 10.01,
+    "durationSeconds": 3978,
+    "type": "training"
+  },
+  {
+    "name": null,
+    "distanceName": null,
+    "date": "2025-05-27",
+    "distanceKm": 7.75,
+    "durationSeconds": 2608,
+    "type": "training"
+  },
+  {
+    "name": "If Vilniaus Pusmaratonis 2025",
+    "distanceName": null,
+    "date": "2025-05-24",
+    "distanceKm": 5,
+    "durationSeconds": 1300,
+    "type": "race"
+  },
+  {
+    "name": null,
+    "distanceName": null,
+    "date": "2025-05-22",
+    "distanceKm": 5.01,
+    "durationSeconds": 1367,
+    "type": "training"
+  },
+  {
+    "name": null,
+    "distanceName": null,
+    "date": "2025-05-20",
+    "distanceKm": 8.84,
+    "durationSeconds": 3191,
+    "type": "training"
+  },
+  {
+    "name": null,
+    "distanceName": null,
+    "date": "2025-05-13",
+    "distanceKm": 5.15,
+    "durationSeconds": 1657,
+    "type": "training"
+  },
+  {
+    "name": null,
+    "distanceName": null,
+    "date": "2025-05-11",
+    "distanceKm": 5.17,
+    "durationSeconds": 1516,
+    "type": "training"
+  },
+  {
+    "name": null,
+    "distanceName": null,
+    "date": "2025-05-06",
+    "distanceKm": 5.02,
+    "durationSeconds": 1501,
+    "type": "training"
+  },
+  {
+    "name": null,
+    "distanceName": null,
+    "date": "2025-04-12",
+    "distanceKm": 5.26,
+    "durationSeconds": 1346,
+    "type": "training"
+  },
+  {
+    "name": null,
+    "distanceName": null,
+    "date": "2025-04-08",
+    "distanceKm": 9.5,
+    "durationSeconds": 3105,
+    "type": "training"
+  },
+  {
+    "name": null,
+    "distanceName": null,
+    "date": "2025-03-22",
+    "distanceKm": 12.55,
+    "durationSeconds": 3930,
+    "type": "training"
+  },
+  {
+    "name": null,
+    "distanceName": null,
+    "date": "2025-03-20",
+    "distanceKm": 5.03,
+    "durationSeconds": 1160,
+    "type": "training"
+  },
+  {
+    "name": null,
+    "distanceName": null,
+    "date": "2025-03-18",
+    "distanceKm": 7.85,
+    "durationSeconds": 2507,
+    "type": "training"
+  },
+  {
+    "name": null,
+    "distanceName": null,
+    "date": "2025-03-17",
+    "distanceKm": 5.01,
+    "durationSeconds": 1600,
+    "type": "training"
+  },
+  {
+    "name": null,
+    "distanceName": null,
+    "date": "2025-03-13",
+    "distanceKm": 5.02,
+    "durationSeconds": 1574,
+    "type": "training"
+  },
+  {
+    "name": null,
+    "distanceName": null,
+    "date": "2025-03-10",
+    "distanceKm": 5.01,
+    "durationSeconds": 1623,
+    "type": "training"
+  },
+  {
+    "name": null,
+    "distanceName": null,
+    "date": "2025-03-08",
+    "distanceKm": 1,
+    "durationSeconds": 319,
+    "type": "training"
+  },
+  {
+    "name": null,
+    "distanceName": null,
+    "date": "2025-03-07",
+    "distanceKm": 5.17,
+    "durationSeconds": 1777,
+    "type": "training"
+  },
+  {
+    "name": null,
+    "distanceName": null,
+    "date": "2025-02-24",
+    "distanceKm": 4.04,
+    "durationSeconds": 1338,
+    "type": "training"
+  },
+  {
+    "name": null,
+    "distanceName": null,
+    "date": "2025-02-20",
+    "distanceKm": 15.46,
+    "durationSeconds": 5257,
+    "type": "training"
+  },
+  {
+    "name": null,
+    "distanceName": null,
+    "date": "2025-02-18",
+    "distanceKm": 7.18,
+    "durationSeconds": 2390,
+    "type": "training"
+  },
+  {
+    "name": null,
+    "distanceName": null,
+    "date": "2025-02-15",
+    "distanceKm": 15.36,
+    "durationSeconds": 4719,
+    "type": "training"
+  },
+  {
+    "name": null,
+    "distanceName": null,
+    "date": "2025-02-13",
+    "distanceKm": 15.25,
+    "durationSeconds": 5027,
+    "type": "training"
+  },
+  {
+    "name": null,
+    "distanceName": null,
+    "date": "2025-02-11",
+    "distanceKm": 7.72,
+    "durationSeconds": 2493,
+    "type": "training"
+  },
+  {
+    "name": null,
+    "distanceName": null,
+    "date": "2025-01-31",
+    "distanceKm": 12.21,
+    "durationSeconds": 4474,
+    "type": "training"
+  },
+  {
+    "name": null,
+    "distanceName": null,
+    "date": "2025-01-29",
+    "distanceKm": 10.25,
+    "durationSeconds": 3127,
+    "type": "training"
+  },
+  {
+    "name": null,
+    "distanceName": null,
+    "date": "2025-01-28",
+    "distanceKm": 9.05,
+    "durationSeconds": 3257,
+    "type": "training"
+  },
+  {
+    "name": null,
+    "distanceName": null,
+    "date": "2025-01-26",
+    "distanceKm": 9.22,
+    "durationSeconds": 2739,
+    "type": "training"
+  },
+  {
+    "name": null,
+    "distanceName": null,
+    "date": "2025-01-24",
+    "distanceKm": 21.51,
+    "durationSeconds": 7281,
+    "type": "training"
+  },
+  {
+    "name": null,
+    "distanceName": null,
+    "date": "2025-01-21",
+    "distanceKm": 8.64,
+    "durationSeconds": 3162,
+    "type": "training"
+  },
+  {
+    "name": null,
+    "distanceName": null,
+    "date": "2025-01-19",
+    "distanceKm": 12.3,
+    "durationSeconds": 3691,
+    "type": "training"
+  },
+  {
+    "name": null,
+    "distanceName": null,
+    "date": "2025-01-16",
+    "distanceKm": 15.6,
+    "durationSeconds": 4824,
+    "type": "training"
+  },
+  {
+    "name": null,
+    "distanceName": null,
+    "date": "2025-01-14",
+    "distanceKm": 8.33,
+    "durationSeconds": 2967,
+    "type": "training"
+  },
+  {
+    "name": "XXXIII tradicinis tarptautinis pagarbos bėgimas „Gyvybės ir Mirties keliu“",
+    "distanceName": null,
+    "date": "2025-01-11",
+    "distanceKm": 9,
+    "durationSeconds": 2950,
+    "type": "race"
+  },
+  {
+    "name": null,
+    "distanceName": null,
+    "date": "2025-01-09",
+    "distanceKm": 15.17,
+    "durationSeconds": 4878,
+    "type": "training"
+  },
+  {
+    "name": null,
+    "distanceName": null,
+    "date": "2025-01-07",
+    "distanceKm": 10.88,
+    "durationSeconds": 4207,
+    "type": "training"
+  },
+  {
+    "name": null,
+    "distanceName": null,
+    "date": "2025-01-02",
+    "distanceKm": 15.04,
+    "durationSeconds": 4954,
+    "type": "training"
+  },
+  {
+    "name": null,
+    "distanceName": null,
+    "date": "2024-12-30",
+    "distanceKm": 9.02,
+    "durationSeconds": 2767,
+    "type": "training"
+  },
+  {
+    "name": null,
+    "distanceName": null,
+    "date": "2024-12-27",
+    "distanceKm": 12.02,
+    "durationSeconds": 3935,
+    "type": "training"
+  },
+  {
+    "name": null,
+    "distanceName": null,
+    "date": "2024-12-23",
+    "distanceKm": 25.07,
+    "durationSeconds": 8563,
+    "type": "training"
+  },
+  {
+    "name": null,
+    "distanceName": null,
+    "date": "2024-12-19",
+    "distanceKm": 12.02,
+    "durationSeconds": 3869,
+    "type": "training"
+  },
+  {
+    "name": null,
+    "distanceName": null,
+    "date": "2024-12-16",
+    "distanceKm": 7.73,
+    "durationSeconds": 2549,
+    "type": "training"
+  },
+  {
+    "name": null,
+    "distanceName": null,
+    "date": "2024-12-10",
+    "distanceKm": 12.04,
+    "durationSeconds": 3766,
+    "type": "training"
+  },
+  {
+    "name": null,
+    "distanceName": null,
+    "date": "2024-12-03",
+    "distanceKm": 7.74,
+    "durationSeconds": 2791,
+    "type": "training"
+  },
+  {
+    "name": "Saulėtekio maratonas 2024",
+    "distanceName": null,
+    "date": "2024-12-01",
+    "distanceKm": 12.6,
+    "durationSeconds": 3471,
+    "type": "race"
+  },
+  {
+    "name": null,
+    "distanceName": null,
+    "date": "2024-12-01",
+    "distanceKm": 11.77,
+    "durationSeconds": 3486,
+    "type": "training"
+  },
+  {
+    "name": null,
+    "distanceName": null,
+    "date": "2024-11-28",
+    "distanceKm": 9.17,
+    "durationSeconds": 3332,
+    "type": "training"
+  },
+  {
+    "name": null,
+    "distanceName": null,
+    "date": "2024-11-26",
+    "distanceKm": 5.01,
+    "durationSeconds": 1368,
+    "type": "training"
+  },
+  {
+    "name": null,
+    "distanceName": null,
+    "date": "2024-11-24",
+    "distanceKm": 10.18,
+    "durationSeconds": 3429,
+    "type": "training"
+  },
+  {
+    "name": null,
+    "distanceName": null,
+    "date": "2024-11-21",
+    "distanceKm": 11.09,
+    "durationSeconds": 3510,
+    "type": "training"
+  },
+  {
+    "name": null,
+    "distanceName": null,
+    "date": "2024-11-19",
+    "distanceKm": 8.53,
+    "durationSeconds": 2705,
+    "type": "training"
+  },
+  {
+    "name": null,
+    "distanceName": null,
+    "date": "2024-11-17",
+    "distanceKm": 11.16,
+    "durationSeconds": 3512,
+    "type": "training"
+  },
+  {
+    "name": null,
+    "distanceName": null,
+    "date": "2024-11-14",
+    "distanceKm": 10.15,
+    "durationSeconds": 3391,
+    "type": "training"
+  },
+  {
+    "name": null,
+    "distanceName": null,
+    "date": "2024-11-12",
+    "distanceKm": 8.02,
+    "durationSeconds": 2598,
+    "type": "training"
+  },
+  {
+    "name": null,
+    "distanceName": null,
+    "date": "2024-11-05",
+    "distanceKm": 7.78,
+    "durationSeconds": 2478,
+    "type": "training"
+  },
+  {
+    "name": null,
+    "distanceName": null,
+    "date": "2024-11-01",
+    "distanceKm": 21.29,
+    "durationSeconds": 7367,
+    "type": "training"
+  },
+  {
+    "name": null,
+    "distanceName": null,
+    "date": "2024-10-29",
+    "distanceKm": 4.31,
+    "durationSeconds": 1397,
+    "type": "training"
+  },
+  {
+    "name": null,
+    "distanceName": null,
+    "date": "2024-10-29",
+    "distanceKm": 4.24,
+    "durationSeconds": 1414,
+    "type": "training"
+  },
+  {
+    "name": null,
+    "distanceName": null,
+    "date": "2024-10-25",
+    "distanceKm": 5.04,
+    "durationSeconds": 1891,
+    "type": "training"
+  },
+  {
+    "name": null,
+    "distanceName": null,
+    "date": "2024-10-22",
+    "distanceKm": 9.34,
+    "durationSeconds": 3182,
+    "type": "training"
+  },
+  {
+    "name": null,
+    "distanceName": null,
+    "date": "2024-10-15",
+    "distanceKm": 5.04,
+    "durationSeconds": 1716,
+    "type": "training"
+  },
+  {
+    "name": null,
+    "distanceName": null,
+    "date": "2024-10-15",
+    "distanceKm": 8.87,
+    "durationSeconds": 3006,
+    "type": "training"
+  },
+  {
+    "name": null,
+    "distanceName": null,
+    "date": "2024-10-15",
+    "distanceKm": 5.01,
+    "durationSeconds": 1704,
+    "type": "training"
+  },
+  {
+    "name": null,
+    "distanceName": null,
+    "date": "2024-10-10",
+    "distanceKm": 5.21,
+    "durationSeconds": 1795,
+    "type": "training"
+  },
+  {
+    "name": null,
+    "distanceName": null,
+    "date": "2024-10-09",
+    "distanceKm": 10.01,
+    "durationSeconds": 3109,
+    "type": "training"
+  },
+  {
+    "name": null,
+    "distanceName": null,
+    "date": "2024-10-06",
+    "distanceKm": 11.54,
+    "durationSeconds": 3556,
+    "type": "training"
+  },
+  {
+    "name": null,
+    "distanceName": null,
+    "date": "2024-10-04",
+    "distanceKm": 11.55,
+    "durationSeconds": 3750,
+    "type": "training"
+  },
+  {
+    "name": null,
+    "distanceName": null,
+    "date": "2024-10-01",
+    "distanceKm": 7.3,
+    "durationSeconds": 2753,
+    "type": "training"
+  },
+  {
+    "name": null,
+    "distanceName": null,
+    "date": "2024-09-29",
+    "distanceKm": 11.51,
+    "durationSeconds": 3401,
+    "type": "training"
+  },
+  {
+    "name": null,
+    "distanceName": null,
+    "date": "2024-09-26",
+    "distanceKm": 10.07,
+    "durationSeconds": 3254,
+    "type": "training"
+  },
+  {
+    "name": null,
+    "distanceName": null,
+    "date": "2024-09-24",
+    "distanceKm": 9.69,
+    "durationSeconds": 3744,
+    "type": "training"
+  },
+  {
+    "name": null,
+    "distanceName": null,
+    "date": "2024-09-22",
+    "distanceKm": 10.03,
+    "durationSeconds": 3123,
+    "type": "training"
+  },
+  {
+    "name": null,
+    "distanceName": null,
+    "date": "2024-09-17",
+    "distanceKm": 9.1,
+    "durationSeconds": 3372,
+    "type": "training"
+  },
+  {
+    "name": "Juozo Songailos bėgimas 2024",
+    "distanceName": null,
+    "date": "2024-09-15",
+    "distanceKm": 7,
+    "durationSeconds": 1893,
+    "type": "race"
+  },
+  {
+    "name": null,
+    "distanceName": null,
+    "date": "2024-09-12",
+    "distanceKm": 5.6,
+    "durationSeconds": 2120,
+    "type": "training"
+  },
+  {
+    "name": "Rimi Vilniaus Maratonas 2024",
+    "distanceName": "Half Marathon",
+    "date": "2024-09-08",
+    "distanceKm": 21.0975,
+    "durationSeconds": 5962,
+    "type": "race"
+  },
+  {
+    "name": null,
+    "distanceName": null,
+    "date": "2024-09-05",
+    "distanceKm": 5.03,
+    "durationSeconds": 1413,
+    "type": "training"
+  },
+  {
+    "name": null,
+    "distanceName": null,
+    "date": "2024-09-03",
+    "distanceKm": 8.82,
+    "durationSeconds": 3252,
+    "type": "training"
+  },
+  {
+    "name": null,
+    "distanceName": null,
+    "date": "2024-09-01",
+    "distanceKm": 11.01,
+    "durationSeconds": 3628,
+    "type": "training"
+  },
+  {
+    "name": null,
+    "distanceName": null,
+    "date": "2024-08-29",
+    "distanceKm": 10.16,
+    "durationSeconds": 3646,
+    "type": "training"
+  },
+  {
+    "name": null,
+    "distanceName": null,
+    "date": "2024-08-27",
+    "distanceKm": 10.2,
+    "durationSeconds": 3308,
+    "type": "training"
+  },
+  {
+    "name": null,
+    "distanceName": null,
+    "date": "2024-08-22",
+    "distanceKm": 15.07,
+    "durationSeconds": 5746,
+    "type": "training"
+  },
+  {
+    "name": null,
+    "distanceName": null,
+    "date": "2024-08-20",
+    "distanceKm": 10.06,
+    "durationSeconds": 3246,
+    "type": "training"
+  },
+  {
+    "name": null,
+    "distanceName": null,
+    "date": "2024-08-18",
+    "distanceKm": 12.05,
+    "durationSeconds": 4339,
+    "type": "training"
+  },
+  {
+    "name": null,
+    "distanceName": null,
+    "date": "2024-08-14",
+    "distanceKm": 1.03,
+    "durationSeconds": 241,
+    "type": "training"
+  },
+  {
+    "name": null,
+    "distanceName": null,
+    "date": "2024-08-13",
+    "distanceKm": 10.42,
+    "durationSeconds": 3309,
+    "type": "training"
+  },
+  {
+    "name": null,
+    "distanceName": null,
+    "date": "2024-08-08",
+    "distanceKm": 11.2,
+    "durationSeconds": 3954,
+    "type": "training"
+  },
+  {
+    "name": null,
+    "distanceName": null,
+    "date": "2024-08-06",
+    "distanceKm": 7.33,
+    "durationSeconds": 2807,
+    "type": "training"
+  },
+  {
+    "name": null,
+    "distanceName": null,
+    "date": "2024-08-03",
+    "distanceKm": 16.11,
+    "durationSeconds": 5144,
+    "type": "training"
+  },
+  {
+    "name": null,
+    "distanceName": null,
+    "date": "2024-07-30",
+    "distanceKm": 7.41,
+    "durationSeconds": 2757,
+    "type": "training"
+  },
+  {
+    "name": null,
+    "distanceName": null,
+    "date": "2024-07-28",
+    "distanceKm": 11.09,
+    "durationSeconds": 3538,
+    "type": "training"
+  },
+  {
+    "name": null,
+    "distanceName": null,
+    "date": "2024-07-26",
+    "distanceKm": 7.07,
+    "durationSeconds": 2822,
+    "type": "training"
+  },
+  {
+    "name": null,
+    "distanceName": null,
+    "date": "2024-07-23",
+    "distanceKm": 7.76,
+    "durationSeconds": 2760,
+    "type": "training"
+  },
+  {
+    "name": null,
+    "distanceName": null,
+    "date": "2024-07-22",
+    "distanceKm": 11.68,
+    "durationSeconds": 3859,
+    "type": "training"
+  },
+  {
+    "name": null,
+    "distanceName": null,
+    "date": "2024-07-18",
+    "distanceKm": 6.23,
+    "durationSeconds": 2036,
+    "type": "training"
+  },
+  {
+    "name": null,
+    "distanceName": null,
+    "date": "2024-07-16",
+    "distanceKm": 7.67,
+    "durationSeconds": 2605,
+    "type": "training"
+  },
+  {
+    "name": "Maratonas „Vilniaus Tiltai“",
+    "distanceName": null,
+    "date": "2024-07-14",
+    "distanceKm": 10.6,
+    "durationSeconds": 2936,
+    "type": "race"
+  },
+  {
+    "name": null,
+    "distanceName": null,
+    "date": "2024-07-11",
+    "distanceKm": 5.87,
+    "durationSeconds": 2070,
+    "type": "training"
+  },
+  {
+    "name": null,
+    "distanceName": null,
+    "date": "2024-07-09",
+    "distanceKm": 7.75,
+    "durationSeconds": 2680,
+    "type": "training"
+  },
+  {
+    "name": null,
+    "distanceName": null,
+    "date": "2024-07-07",
+    "distanceKm": 6.11,
+    "durationSeconds": 2038,
+    "type": "training"
+  },
+  {
+    "name": null,
+    "distanceName": null,
+    "date": "2024-07-05",
+    "distanceKm": 21.31,
+    "durationSeconds": 7258,
+    "type": "training"
+  },
+  {
+    "name": null,
+    "distanceName": null,
+    "date": "2024-07-02",
+    "distanceKm": 7.73,
+    "durationSeconds": 2526,
+    "type": "training"
+  },
+  {
+    "name": null,
+    "distanceName": null,
+    "date": "2024-06-20",
+    "distanceKm": 5.52,
+    "durationSeconds": 2149,
+    "type": "training"
+  },
+  {
+    "name": null,
+    "distanceName": null,
+    "date": "2024-06-18",
+    "distanceKm": 14.06,
+    "durationSeconds": 4630,
+    "type": "training"
+  },
+  {
+    "name": null,
+    "distanceName": null,
+    "date": "2024-06-16",
+    "distanceKm": 5.05,
+    "durationSeconds": 1551,
+    "type": "training"
+  },
+  {
+    "name": null,
+    "distanceName": null,
+    "date": "2024-06-11",
+    "distanceKm": 8.25,
+    "durationSeconds": 3042,
+    "type": "training"
+  },
+  {
+    "name": null,
+    "distanceName": null,
+    "date": "2024-06-09",
+    "distanceKm": 12.17,
+    "durationSeconds": 3783,
+    "type": "training"
+  },
+  {
+    "name": null,
+    "distanceName": null,
+    "date": "2024-06-06",
+    "distanceKm": 6.43,
+    "durationSeconds": 2133,
+    "type": "training"
+  },
+  {
+    "name": null,
+    "distanceName": null,
+    "date": "2024-06-04",
+    "distanceKm": 4.59,
+    "durationSeconds": 1838,
+    "type": "training"
+  },
+  {
+    "name": null,
+    "distanceName": null,
+    "date": "2024-06-01",
+    "distanceKm": 22.27,
+    "durationSeconds": 7560,
+    "type": "training"
+  },
+  {
+    "name": null,
+    "distanceName": null,
+    "date": "2024-05-30",
+    "distanceKm": 7.41,
+    "durationSeconds": 2529,
+    "type": "training"
+  },
+  {
+    "name": null,
+    "distanceName": null,
+    "date": "2024-05-28",
+    "distanceKm": 8.35,
+    "durationSeconds": 3167,
+    "type": "training"
+  },
+  {
+    "name": null,
+    "distanceName": null,
+    "date": "2024-05-26",
+    "distanceKm": 8.56,
+    "durationSeconds": 2832,
+    "type": "training"
+  },
+  {
+    "name": null,
+    "distanceName": null,
+    "date": "2024-05-23",
+    "distanceKm": 6.23,
+    "durationSeconds": 2106,
+    "type": "training"
+  },
+  {
+    "name": null,
+    "distanceName": null,
+    "date": "2024-05-21",
+    "distanceKm": 7.08,
+    "durationSeconds": 2599,
+    "type": "training"
+  },
+  {
+    "name": null,
+    "distanceName": null,
+    "date": "2024-05-16",
+    "distanceKm": 6.65,
+    "durationSeconds": 2266,
+    "type": "training"
+  },
+  {
+    "name": null,
+    "distanceName": null,
+    "date": "2024-05-14",
+    "distanceKm": 9.18,
+    "durationSeconds": 3185,
+    "type": "training"
+  },
+  {
+    "name": null,
+    "distanceName": null,
+    "date": "2024-05-10",
+    "distanceKm": 5.6,
+    "durationSeconds": 1987,
+    "type": "training"
+  },
+  {
+    "name": null,
+    "distanceName": null,
+    "date": "2024-05-07",
+    "distanceKm": 8.06,
+    "durationSeconds": 2865,
+    "type": "training"
+  },
+  {
+    "name": null,
+    "distanceName": null,
+    "date": "2024-05-05",
+    "distanceKm": 11.46,
+    "durationSeconds": 3619,
+    "type": "training"
+  },
+  {
+    "name": null,
+    "distanceName": null,
+    "date": "2024-05-03",
+    "distanceKm": 5.52,
+    "durationSeconds": 1861,
+    "type": "training"
+  },
+  {
+    "name": null,
+    "distanceName": null,
+    "date": "2024-04-30",
+    "distanceKm": 5.63,
+    "durationSeconds": 2049,
+    "type": "training"
+  },
+  {
+    "name": null,
+    "distanceName": null,
+    "date": "2024-04-28",
+    "distanceKm": 10.56,
+    "durationSeconds": 3605,
+    "type": "training"
+  },
+  {
+    "name": null,
+    "distanceName": null,
+    "date": "2024-04-25",
+    "distanceKm": 5.52,
+    "durationSeconds": 1863,
+    "type": "training"
+  },
+  {
+    "name": null,
+    "distanceName": null,
+    "date": "2024-04-23",
+    "distanceKm": 8.02,
+    "durationSeconds": 3071,
+    "type": "training"
+  },
+  {
+    "name": null,
+    "distanceName": null,
+    "date": "2024-04-20",
+    "distanceKm": 6.27,
+    "durationSeconds": 2138,
+    "type": "training"
+  },
+  {
+    "name": null,
+    "distanceName": null,
+    "date": "2024-04-18",
+    "distanceKm": 5.7,
+    "durationSeconds": 2078,
+    "type": "training"
+  },
+  {
+    "name": null,
+    "distanceName": null,
+    "date": "2024-04-16",
+    "distanceKm": 10.22,
+    "durationSeconds": 3309,
+    "type": "training"
+  },
+  {
+    "name": "Bėgimas „Vilkų takais“ 2024",
+    "distanceName": null,
+    "date": "2024-04-14",
+    "distanceKm": 5.2,
+    "durationSeconds": 1527,
+    "type": "race"
+  },
+  {
+    "name": null,
+    "distanceName": null,
+    "date": "2024-04-12",
+    "distanceKm": 5.31,
+    "durationSeconds": 1887,
+    "type": "training"
+  },
+  {
+    "name": null,
+    "distanceName": null,
+    "date": "2024-04-08",
+    "distanceKm": 5.13,
+    "durationSeconds": 1848,
+    "type": "training"
+  },
+  {
+    "name": null,
+    "distanceName": null,
+    "date": "2024-03-23",
+    "distanceKm": 14.1,
+    "durationSeconds": 4869,
+    "type": "training"
+  },
+  {
+    "name": null,
+    "distanceName": null,
+    "date": "2024-03-21",
+    "distanceKm": 6.49,
+    "durationSeconds": 2184,
+    "type": "training"
+  },
+  {
+    "name": null,
+    "distanceName": null,
+    "date": "2024-03-19",
+    "distanceKm": 5.17,
+    "durationSeconds": 1906,
+    "type": "training"
+  },
+  {
+    "name": null,
+    "distanceName": null,
+    "date": "2024-03-16",
+    "distanceKm": 5.71,
+    "durationSeconds": 1839,
+    "type": "training"
+  },
+  {
+    "name": null,
+    "distanceName": null,
+    "date": "2024-03-14",
+    "distanceKm": 5.61,
+    "durationSeconds": 1841,
+    "type": "training"
+  },
+  {
+    "name": null,
+    "distanceName": null,
+    "date": "2024-03-11",
+    "distanceKm": 11.2,
+    "durationSeconds": 3847,
+    "type": "training"
+  },
+  {
+    "name": null,
+    "distanceName": null,
+    "date": "2024-03-05",
+    "distanceKm": 3.29,
+    "durationSeconds": 1121,
+    "type": "training"
+  },
+  {
+    "name": null,
+    "distanceName": null,
+    "date": "2024-03-05",
+    "distanceKm": 1.88,
+    "durationSeconds": 642,
+    "type": "training"
+  },
+  {
+    "name": null,
+    "distanceName": null,
+    "date": "2024-03-03",
+    "distanceKm": 5.55,
+    "durationSeconds": 1814,
+    "type": "training"
+  },
+  {
+    "name": null,
+    "distanceName": null,
+    "date": "2024-02-29",
+    "distanceKm": 6.07,
+    "durationSeconds": 2013,
+    "type": "training"
+  },
+  {
+    "name": "XXXII tradicinis tarptautinis pagarbos bėgimas „Gyvybės ir Mirties keliu“",
+    "distanceName": null,
+    "date": "2024-01-14",
+    "distanceKm": 9,
+    "durationSeconds": 3155,
+    "type": "race"
+  },
+  {
+    "name": "Rimi Vilniaus Maratonas 2023",
+    "distanceName": null,
+    "date": "2023-09-10",
+    "distanceKm": 10,
+    "durationSeconds": 3058,
+    "type": "race"
+  },
+  {
+    "name": "Vilnius 700 Pusmaratonis 2023",
+    "distanceName": null,
+    "date": "2023-05-27",
+    "distanceKm": 10,
+    "durationSeconds": 3292,
+    "type": "race"
+  },
+  {
+    "name": "Bėgimas „Vilkų takais“ 2023",
+    "distanceName": null,
+    "date": "2023-04-16",
+    "distanceKm": 5.2,
+    "durationSeconds": 1603,
+    "type": "race"
+  },
+  {
+    "name": "Rimi Vilniaus maratonas 2022",
+    "distanceName": null,
+    "date": "2022-09-11",
+    "distanceKm": 5,
+    "durationSeconds": 1584,
+    "type": "race"
+  }
 ]

@@ -101,6 +101,10 @@
   margin: 0 8px 24px;
 }
 
+.collection-statistics > .collection-statistics {
+  margin-top: 20px;
+}
+
 .collection-statistics-heading {
   width: fit-content;
   margin: 0 auto 16px;

@@ -24,6 +24,8 @@ export function HomePage({ jobsResource, hikesResource, runsResource, tripsResou
   const jobs = sortJobsByDate(jobsResource.data)
   const hikes = sortHikesByDate(hikesResource.data)
   const runs = sortRunsByDate(runsResource.data)
+  const races = runs.filter((run) => run.type === 'race')
+  const trainingRuns = runs.filter((run) => run.type === 'training')
   const trips = sortTripsByDate(tripsResource.data)
   const reviewDataReady = [hikesResource, runsResource, tripsResource]
     .every((resource) => !resource.isLoading && !resource.hasError)
@@ -116,19 +118,30 @@ export function HomePage({ jobsResource, hikesResource, runsResource, tripsResou
         beforeContent={!runsResource.isLoading && !runsResource.hasError
           ? <>
             <CollectionStatistics
-              label="Run overview"
-              heading="Overview"
-              statistics={getRunStatistics(runsResource.data)}
+              label="All runs overview"
+              heading="All runs"
+              statistics={getRunStatistics(runs)}
             />
             <CollectionStatistics
-              label="Run best results"
-              heading="Best results"
-              statistics={getRunBestResults(runsResource.data)}
-            />
+              label="Race overview"
+              heading="Race overview"
+              statistics={getRunStatistics(races, 'races')}
+            >
+              <CollectionStatistics
+                label="Race best results"
+                heading="Best results"
+                statistics={getRunBestResults(races)}
+              />
+              <CollectionStatistics
+                label="Race runs by distance"
+                heading="Runs by distance"
+                statistics={getRunDistanceCounts(races)}
+              />
+            </CollectionStatistics>
             <CollectionStatistics
-              label="Run counts by distance"
-              heading="Runs by distance"
-              statistics={getRunDistanceCounts(runsResource.data)}
+              label="Training overview"
+              heading="Training overview"
+              statistics={getRunStatistics(trainingRuns, 'training runs')}
             />
           </>
           : null}

@@ -64,8 +64,8 @@ export function CollectionSection<T>({
     if (!viewport) return
 
     const isVertical = window.matchMedia('(max-width: 768px)').matches
-    const track = viewport.firstElementChild
-    const firstCard = track?.firstElementChild
+    const firstCard = viewport.querySelector('.entry-card, .trip-card')
+    const track = firstCard?.parentElement ?? viewport.firstElementChild
     const cardSize = firstCard instanceof HTMLElement
       ? (isVertical ? firstCard.offsetHeight : firstCard.offsetWidth)
       : (isVertical ? viewport.clientHeight : viewport.clientWidth) * 0.85

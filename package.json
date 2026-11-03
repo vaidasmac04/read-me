@@ -7,11 +7,15 @@
     "dev": "vite",
     "build": "tsc -b && vite build",
     "lint": "eslint .",
+    "convert:training-runs": "node development/tools/convert-activities-to-runs-training.mjs",
+    "remove:overlapping-training-runs": "node development/tools/remove-overlapping-training-runs.mjs",
+    "merge:runs": "node development/tools/merge-runs.mjs",
     "preview": "vite preview",
     "predeploy": "npm run build",
     "deploy": "gh-pages -d dist"
   },
   "dependencies": {
+    "csv-parse": "^7.0.3",
     "flag-icons": "^7.6.0",
     "react": "^19.2.8",
     "react-dom": "^19.2.8",

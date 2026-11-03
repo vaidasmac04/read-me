@@ -1,11 +1,13 @@
 export type DistanceName = 'Marathon' | 'Half Marathon' | null
+export type RunType = 'race' | 'training'
 
 export interface Run {
-  name: string
+  name: string | null
   distanceName: DistanceName
   date: string
   distanceKm: number
   durationSeconds: number
+  type: RunType
 }
 
 function isIsoDate(value: unknown): value is string {
@@ -20,7 +22,7 @@ function isRun(value: unknown): value is Run {
 
   return (
     'name' in value &&
-    typeof value.name === 'string' &&
+    (typeof value.name === 'string' || value.name === null) &&
     'distanceName' in value &&
     (value.distanceName === 'Marathon' ||
       value.distanceName === 'Half Marathon' ||
@@ -34,7 +36,9 @@ function isRun(value: unknown): value is Run {
     'durationSeconds' in value &&
     typeof value.durationSeconds === 'number' &&
     Number.isInteger(value.durationSeconds) &&
-    value.durationSeconds > 0
+    value.durationSeconds > 0 &&
+    'type' in value &&
+    (value.type === 'race' || value.type === 'training')
   )
 }
 

@@ -4,7 +4,7 @@ import { formatDate, formatDuration, formatPace } from '../utils/dateFormatting'
 function RunCard({ run }: { run: Run }) {
   return (
     <article className="entry-card run-card">
-      <h3>{run.name}</h3>
+      {run.name && <h3>{run.name}</h3>}
       {run.distanceName && <span className="run-distance-name">{run.distanceName}</span>}
       <p className="entry-date-range">{formatDate(run.date)}</p>
       <p className="run-result">
@@ -18,7 +18,9 @@ function RunCard({ run }: { run: Run }) {
 export function RunCards({ runs }: { runs: Run[] }) {
   return (
     <div className="runs-grid">
-      {runs.map((run) => <RunCard key={`${run.name}-${run.date}`} run={run} />)}
+      {runs.map((run, index) => (
+        <RunCard key={`${run.type}-${run.date}-${run.distanceKm}-${run.durationSeconds}-${index}`} run={run} />
+      ))}
     </div>
   )
 }
