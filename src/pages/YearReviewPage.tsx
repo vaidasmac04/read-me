@@ -3,6 +3,8 @@ import type { Hike } from '../data/hikesService'
 import type { Run } from '../data/runsService'
 import type { Trip } from '../data/tripsService'
 import type { AsyncData } from '../hooks/useAsyncData'
+import { CollectionCardLimit } from '../components/CollectionCardLimit'
+import { CollectionSection } from '../components/CollectionSection'
 import { CollectionStatistics } from '../components/CollectionStatistics'
 import { HikeCards } from '../components/HikeCards'
 import { PlacesVisited } from '../components/PlacesVisited'
@@ -10,6 +12,7 @@ import { RunCards } from '../components/RunCards'
 import { TripCards } from '../components/TripCards'
 import { sortHikesByDate, sortRunsByDate, sortTripsByDate } from '../utils/collectionSorting'
 import { formatKilometers } from '../utils/dateFormatting'
+import { getHikeStatistics, getRunBestResults, getRunStatistics, getTripStatistics } from '../utils/collectionStatistics'
 import { getAvailableReviewYears, getYearReviewData } from '../utils/yearReview'
 
 interface YearReviewPageProps {
@@ -45,6 +48,9 @@ export function YearReviewPage({ year, hikesResource, runsResource, tripsResourc
   const hasError = resources.some((resource) => resource.hasError)
   const availableYears = getAvailableReviewYears(tripsResource.data, hikesResource.data, runsResource.data)
   const review = getYearReviewData(year, tripsResource.data, hikesResource.data, runsResource.data)
+  const yearRuns = sortRunsByDate(review.runs)
+  const trainingRuns = yearRuns.filter((run) => run.type === 'training')
+  const raceRuns = yearRuns.filter((run) => run.type === 'race')
 
   return (
     <main className="page-shell archive-page year-review-page">
@@ -88,18 +94,88 @@ export function YearReviewPage({ year, hikesResource, runsResource, tripsResourc
 
           {review.trips.length > 0 && (
             <YearReviewSection kicker="Travel" title="Trips">
+              <CollectionStatistics
+                label="Trip overview"
+                heading="Overview"
+                statistics={getTripStatistics(review.trips)}
+              />
               <PlacesVisited trips={review.trips} selectedCountry={null} embedded />
-              <TripCards trips={sortTripsByDate(review.trips)} />
+              <CollectionCardLimit items={sortTripsByDate(review.trips)} label="Year review trips">
+                {(visibleTrips) => (
+                  <div className="collection-vertical-scroll" role="region" aria-label="Trip cards" tabIndex={0}>
+                    <TripCards trips={visibleTrips} />
+                  </div>
+                )}
+              </CollectionCardLimit>
             </YearReviewSection>
           )}
           {review.hikes.length > 0 && (
             <YearReviewSection kicker="Outdoors" title="Hikes">
-              <HikeCards hikes={sortHikesByDate(review.hikes)} />
+              <CollectionStatistics
+                label="Hike overview"
+                heading="Overview"
+                statistics={getHikeStatistics(review.hikes)}
+              />
+              <CollectionCardLimit items={sortHikesByDate(review.hikes)} label="Year review hikes">
+                {(visibleHikes) => (
+                  <div className="collection-vertical-scroll" role="region" aria-label="Hike cards" tabIndex={0}>
+                    <HikeCards hikes={visibleHikes} />
+                  </div>
+                )}
+              </CollectionCardLimit>
             </YearReviewSection>
           )}
           {review.runs.length > 0 && (
             <YearReviewSection kicker="Running" title="Runs">
-              <RunCards runs={sortRunsByDate(review.runs)} />
+              <div className="run-subsections">
+                <CollectionSection
+                  title="Training"
+                  resource={runsResource}
+                  items={trainingRuns}
+                  emptyMessage="No training runs to show for this year."
+                  beforeContent={<CollectionStatistics
+                    label="Training overview"
+                    heading="Training overview"
+                    statistics={getRunStatistics(trainingRuns, 'training runs')}
+                  />}
+                >
+                  {(entries) => (
+                    <CollectionCardLimit items={entries} label="Year review training runs">
+                      {(visibleEntries) => (
+                        <div className="collection-vertical-scroll" role="region" aria-label="Training runs" tabIndex={0}>
+                          <RunCards runs={visibleEntries} />
+                        </div>
+                      )}
+                    </CollectionCardLimit>
+                  )}
+                </CollectionSection>
+                <CollectionSection
+                  title="Races"
+                  resource={runsResource}
+                  items={raceRuns}
+                  emptyMessage="No races to show for this year."
+                  beforeContent={<CollectionStatistics
+                    label="Race overview"
+                    heading="Race overview"
+                    statistics={getRunStatistics(raceRuns, 'races')}
+                  >
+                    <CollectionStatistics
+                      label="Race best results"
+                      statistics={getRunBestResults(raceRuns)}
+                    />
+                  </CollectionStatistics>}
+                >
+                  {(entries) => (
+                    <CollectionCardLimit items={entries} label="Year review race runs">
+                      {(visibleEntries) => (
+                        <div className="collection-vertical-scroll" role="region" aria-label="Race runs" tabIndex={0}>
+                          <RunCards runs={visibleEntries} />
+                        </div>
+                      )}
+                    </CollectionCardLimit>
+                  )}
+                </CollectionSection>
+              </div>
             </YearReviewSection>
           )}
         </>

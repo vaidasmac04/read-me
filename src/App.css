@@ -101,8 +101,179 @@
   margin: 0 8px 24px;
 }
 
+.run-subsections {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 20px;
+  margin-top: 24px;
+}
+
+.run-subsections > .collection-section {
+  min-width: 0;
+  margin: 0;
+  padding: 20px;
+  border: 1px solid #e7dfd7;
+  border-radius: 12px;
+  background: transparent;
+}
+
+.collection-vertical-scroll {
+  max-height: 430px;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+}
+
+.collection-card-limit[data-expanded="true"] .collection-vertical-scroll {
+  max-height: none;
+  overflow-y: visible;
+}
+
+.collection-card-limit {
+  display: grid;
+  gap: 12px;
+}
+
+.collection-card-limit-controls {
+  display: inline-flex;
+  justify-self: end;
+  overflow: hidden;
+  border: 1px solid #d9cbbb;
+  border-radius: 6px;
+}
+
+.collection-card-limit-controls button {
+  padding: 6px 12px;
+  border: 0;
+  border-right: 1px solid #d9cbbb;
+  background: #fffdfb;
+  color: #564a43;
+  font: inherit;
+  cursor: pointer;
+}
+
+.collection-card-limit-controls button[aria-expanded="true"] {
+  background: #3f684f;
+  color: #fffdfb;
+}
+
+.collection-card-limit-controls button:focus-visible {
+  position: relative;
+  z-index: 1;
+  outline: 2px solid #3f684f;
+  outline-offset: -2px;
+}
+
 .collection-statistics > .collection-statistics {
   margin-top: 20px;
+}
+
+.run-overview-tabs {
+  margin-top: 20px;
+}
+
+.run-overview-tab-list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+}
+
+.run-overview-tab {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 10px;
+  border: 0;
+  background: transparent;
+  color: #69513f;
+  font: inherit;
+  font-weight: 600;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.run-overview-tab::after {
+  width: 7px;
+  height: 7px;
+  border-right: 1.5px solid currentColor;
+  border-bottom: 1.5px solid currentColor;
+  content: '';
+  transform: translateY(-2px) rotate(45deg);
+  transition: transform 0.18s ease;
+}
+
+.run-overview-tab[aria-expanded="true"] {
+  background: #edf3eb;
+  color: #3f684f;
+}
+
+.run-overview-tab[aria-expanded="true"]::after {
+  transform: translateY(2px) rotate(225deg);
+}
+
+.run-overview-tab:focus-visible {
+  outline: 2px solid #3f684f;
+  outline-offset: 3px;
+}
+
+.run-overview-tab-panel {
+  padding-top: 16px;
+}
+
+.run-period-breakdown-tabs {
+  display: grid;
+  gap: 12px;
+}
+
+.run-period-breakdown-tab-list {
+  display: flex;
+  justify-content: center;
+  gap: 4px;
+}
+
+.run-period-breakdown-tab {
+  padding: 6px 10px;
+  border: 0;
+  border-radius: 4px;
+  background: transparent;
+  color: #69513f;
+  font: inherit;
+  cursor: pointer;
+}
+
+.run-period-breakdown-tab[aria-selected="true"] {
+  background: #edf3eb;
+  color: #3f684f;
+  font-weight: 600;
+}
+
+.run-period-breakdown-tab:focus-visible,
+.run-period-breakdown-panel:focus-visible {
+  outline: 2px solid #3f684f;
+  outline-offset: 3px;
+}
+
+.distance-breakdown-table {
+  width: min(100%, 520px);
+  margin: 0 auto;
+  border-collapse: collapse;
+  text-align: center;
+}
+
+.distance-breakdown-table th,
+.distance-breakdown-table td {
+  padding: 9px 12px;
+  border-bottom: 1px solid #e7dfd7;
+}
+
+.distance-breakdown-table tbody th {
+  color: #564a43;
+  font-weight: 600;
+}
+
+.distance-breakdown-table tbody td {
+  color: #201812;
+  font-weight: 700;
 }
 
 .collection-statistics-heading {

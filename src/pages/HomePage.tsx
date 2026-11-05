@@ -10,7 +10,7 @@ import { JobCards } from '../components/JobCards'
 import { RunCards } from '../components/RunCards'
 import { TripCards } from '../components/TripCards'
 import { sortHikesByDate, sortJobsByDate, sortRunsByDate, sortTripsByDate } from '../utils/collectionSorting'
-import { getHikeStatistics, getLongestHikeStatistics, getRunBestResults, getRunDistanceCounts, getRunStatistics, getTripStatistics } from '../utils/collectionStatistics'
+import { getHikeStatistics, getLongestHikeStatistics, getRunBestResults, getRunStatistics, getTripStatistics } from '../utils/collectionStatistics'
 import { getAvailableReviewYears } from '../utils/yearReview'
 
 interface HomePageProps {
@@ -24,8 +24,6 @@ export function HomePage({ jobsResource, hikesResource, runsResource, tripsResou
   const jobs = sortJobsByDate(jobsResource.data)
   const hikes = sortHikesByDate(hikesResource.data)
   const runs = sortRunsByDate(runsResource.data)
-  const races = runs.filter((run) => run.type === 'race')
-  const trainingRuns = runs.filter((run) => run.type === 'training')
   const trips = sortTripsByDate(tripsResource.data)
   const reviewDataReady = [hikesResource, runsResource, tripsResource]
     .every((resource) => !resource.isLoading && !resource.hasError)
@@ -114,39 +112,58 @@ export function HomePage({ jobsResource, hikesResource, runsResource, tripsResou
         resource={runsResource}
         items={runs}
         emptyMessage="No runs to show yet."
-        enableCardNavigation
         beforeContent={!runsResource.isLoading && !runsResource.hasError
           ? <>
             <CollectionStatistics
-              label="All runs overview"
-              heading="All runs"
+              label="Run overview"
+              heading="Overview"
               statistics={getRunStatistics(runs)}
-            />
-            <CollectionStatistics
-              label="Race overview"
-              heading="Race overview"
-              statistics={getRunStatistics(races, 'races')}
-            >
-              <CollectionStatistics
-                label="Race best results"
-                heading="Best results"
-                statistics={getRunBestResults(races)}
-              />
-              <CollectionStatistics
-                label="Race runs by distance"
-                heading="Runs by distance"
-                statistics={getRunDistanceCounts(races)}
-              />
-            </CollectionStatistics>
-            <CollectionStatistics
-              label="Training overview"
-              heading="Training overview"
-              statistics={getRunStatistics(trainingRuns, 'training runs')}
             />
           </>
           : null}
       >
-        {(entries) => <RunCards runs={entries} />}
+        {(entries) => {
+          const trainingEntries = entries.filter((run) => run.type === 'training')
+          const raceEntries = entries.filter((run) => run.type === 'race')
+
+          return (
+            <div className="run-subsections">
+              <CollectionSection
+                title="Training"
+                resource={runsResource}
+                items={trainingEntries}
+                emptyMessage="No training runs to show yet."
+                enableCardNavigation
+                beforeContent={<CollectionStatistics
+                  label="Training overview"
+                  heading="Training overview"
+                  statistics={getRunStatistics(trainingEntries, 'training runs')}
+                />}
+              >
+                {(trainingRuns) => <RunCards runs={trainingRuns} />}
+              </CollectionSection>
+              <CollectionSection
+                title="Races"
+                resource={runsResource}
+                items={raceEntries}
+                emptyMessage="No races to show yet."
+                enableCardNavigation
+                beforeContent={<CollectionStatistics
+                  label="Race overview"
+                  heading="Race overview"
+                  statistics={getRunStatistics(raceEntries, 'races')}
+                >
+                  <CollectionStatistics
+                    label="Race best results"
+                    statistics={getRunBestResults(raceEntries)}
+                  />
+                </CollectionStatistics>}
+              >
+                {(raceRuns) => <RunCards runs={raceRuns} />}
+              </CollectionSection>
+            </div>
+          )
+        }}
       </CollectionSection>
     </main>
   )
