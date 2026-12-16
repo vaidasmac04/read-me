@@ -336,9 +336,15 @@
 }
 
 .places-visited-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
   gap: 24px 32px;
+}
+
+.places-country {
+  flex: 0 1 190px;
+  min-width: min(100%, 190px);
 }
 
 .places-visited-section .section-heading {
