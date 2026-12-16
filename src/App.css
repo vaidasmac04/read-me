@@ -219,11 +219,13 @@
 }
 
 .run-overview-tab-panel {
+  min-width: 0;
   padding-top: 16px;
 }
 
 .run-period-breakdown-tabs {
   display: grid;
+  min-width: 0;
   gap: 12px;
 }
 
@@ -255,6 +257,10 @@
   outline-offset: 3px;
 }
 
+.run-period-breakdown-panel {
+  min-width: 0;
+}
+
 .distance-breakdown-table {
   width: max-content;
   min-width: min(100%, 520px);
@@ -271,6 +277,9 @@
 }
 
 .run-breakdown-scroll {
+  width: 100%;
+  min-width: 0;
+  box-sizing: border-box;
   overflow-x: auto;
   overscroll-behavior-x: contain;
 }
