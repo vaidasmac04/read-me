@@ -1,5 +1,23 @@
 [
   {
+    "title": "Christmas trip",
+    "country": [
+      "Germany"
+    ],
+    "region": "Europe",
+    "season": "Winter 2026",
+    "fromDate": "2026-12-04",
+    "toDate": "2026-12-07",
+    "cities": [
+      {
+        "name": "Berlin",
+        "fromDate": "2026-12-04",
+        "toDate": "2026-12-07",
+        "country": "Germany"
+      }
+    ]
+  },
+  {
     "title": "Honeymoon",
     "country": [
       "Japan"
