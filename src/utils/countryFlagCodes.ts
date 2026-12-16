@@ -1,4 +1,5 @@
 const countryFlagCodes: Record<string, string> = {
+  Germany: 'de',
   Estonia: 'ee',
   Finland: 'fi',
   Greece: 'gr',
