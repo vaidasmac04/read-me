@@ -66,11 +66,16 @@ function RunPeriodBreakdownTable({
     </table>
   )
 
-  return scrollable ? (
-    <div className="collection-vertical-scroll" role="region" aria-label={`${label} breakdown table`} tabIndex={0}>
+  return (
+    <div
+      className={scrollable ? 'collection-vertical-scroll run-breakdown-scroll' : 'run-breakdown-scroll'}
+      role="region"
+      aria-label={`${label} breakdown table`}
+      tabIndex={0}
+    >
       {table}
     </div>
-  ) : table
+  )
 }
 
 function RunPeriodBreakdownTabs({
@@ -209,7 +214,7 @@ function RunOverviewTabs({ runs }: { runs: Run[] }) {
         hidden={expandedTab === null}
       >
         {expandedTab === 'distance' ? (
-          <div className="collection-vertical-scroll" role="region" aria-label="Distance breakdown table" tabIndex={0}>
+          <div className="collection-vertical-scroll run-breakdown-scroll" role="region" aria-label="Distance breakdown table" tabIndex={0}>
             <table className="distance-breakdown-table" aria-label="Run counts by distance range">
               <tbody>
                 {getRunDistanceIntervalCounts(runs).map((statistic) => (
@@ -222,7 +227,7 @@ function RunOverviewTabs({ runs }: { runs: Run[] }) {
             </table>
           </div>
         ) : expandedTab === 'year' ? (
-          <div className="collection-vertical-scroll" role="region" aria-label="Year breakdown table" tabIndex={0}>
+          <div className="collection-vertical-scroll run-breakdown-scroll" role="region" aria-label="Year breakdown table" tabIndex={0}>
             <table className="distance-breakdown-table" aria-label="Run counts, total distance, and total time by year">
               <tbody>
                 {getRunYearBreakdown(runs).map(({ year, runCount, totalDistanceKm, totalDurationSeconds }) => (

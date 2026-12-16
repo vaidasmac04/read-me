@@ -180,6 +180,7 @@
 
 .run-overview-tab {
   display: inline-flex;
+  flex-shrink: 0;
   align-items: center;
   gap: 8px;
   padding: 8px 10px;
@@ -190,6 +191,7 @@
   font-weight: 600;
   border-radius: 4px;
   cursor: pointer;
+  white-space: nowrap;
 }
 
 .run-overview-tab::after {
@@ -254,7 +256,8 @@
 }
 
 .distance-breakdown-table {
-  width: min(100%, 520px);
+  width: max-content;
+  min-width: min(100%, 520px);
   margin: 0 auto;
   border-collapse: collapse;
   text-align: center;
@@ -264,6 +267,12 @@
 .distance-breakdown-table td {
   padding: 9px 12px;
   border-bottom: 1px solid #e7dfd7;
+  white-space: nowrap;
+}
+
+.run-breakdown-scroll {
+  overflow-x: auto;
+  overscroll-behavior-x: contain;
 }
 
 .distance-breakdown-table tbody th {
@@ -1030,5 +1039,12 @@
 
   .trips-map-filter {
     align-items: flex-start;
+  }
+
+  .run-overview-tab-list {
+    flex-wrap: nowrap;
+    justify-content: flex-start;
+    overflow-x: auto;
+    overscroll-behavior-x: contain;
   }
 }
