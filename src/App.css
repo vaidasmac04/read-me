@@ -1520,7 +1520,7 @@
   transition: transform 200ms ease, box-shadow 200ms ease, border-color 200ms ease;
 }
 
-.trip-card {
+.trip-grid > .trip-card {
   min-height: 245px;
   padding: 18px 20px;
 }
