@@ -10,7 +10,8 @@ import { YearReviewPage } from './pages/YearReviewPage'
 import './App.css'
 
 function getHashRoute(): string {
-  return window.location.hash.slice(1) || '/'
+  const hash = window.location.hash.slice(1)
+  return hash.startsWith('/') ? hash : '/'
 }
 
 function App() {
@@ -23,7 +24,9 @@ function App() {
   useEffect(() => {
     const updateRoute = () => {
       setRoute(getHashRoute())
-      window.scrollTo(0, 0)
+      if (!window.location.hash || window.location.hash.startsWith('#/')) {
+        window.scrollTo(0, 0)
+      }
     }
 
     window.addEventListener('hashchange', updateRoute)

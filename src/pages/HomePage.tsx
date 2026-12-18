@@ -11,6 +11,7 @@ import { RunCards } from '../components/RunCards'
 import { TripCards } from '../components/TripCards'
 import { sortHikesByDate, sortJobsByDate, sortRunsByDate, sortTripsByDate } from '../utils/collectionSorting'
 import { getHikeStatistics, getLongestHikeStatistics, getRunBestResults, getRunStatistics, getTripStatistics } from '../utils/collectionStatistics'
+import { formatDate } from '../utils/dateFormatting'
 import { getAvailableReviewYears } from '../utils/yearReview'
 
 interface HomePageProps {
@@ -28,20 +29,84 @@ export function HomePage({ jobsResource, hikesResource, runsResource, tripsResou
   const reviewDataReady = [hikesResource, runsResource, tripsResource]
     .every((resource) => !resource.isLoading && !resource.hasError)
   const reviewYears = getAvailableReviewYears(trips, hikes, runs)
+  const latestActivities = [
+    ...trips.map((trip) => ({
+      type: 'Trip' as const,
+      date: trip.toDate ?? trip.fromDate ?? '',
+      key: `${trip.fromDate ?? ''}-${trip.toDate ?? ''}-${trip.country.join('-')}`,
+      title: trip.country.join(' · ') || trip.title || 'Trip',
+      detail: [trip.title, trip.season, trip.region].filter(Boolean).join(' · '),
+      icon: '✈',
+    })),
+    ...runs.map((run) => ({
+      type: run.type === 'race' ? 'Race' as const : 'Run' as const,
+      date: run.date,
+      key: `${run.date}-${run.distanceKm}-${run.durationSeconds}`,
+      title: run.name ?? run.distanceName ?? `${run.distanceKm} km run`,
+      detail: formatDate(run.date),
+      icon: '↗',
+    })),
+    ...hikes.map((hike) => ({
+      type: 'Hike' as const,
+      date: hike.date,
+      key: `${hike.date}-${hike.title}`,
+      title: hike.title,
+      detail: `${hike.city}, ${hike.country} · ${formatDate(hike.date)}`,
+      icon: '⌁',
+    })),
+  ]
+    .sort((first, second) => second.date.localeCompare(first.date))
+    .slice(0, 3)
 
   return (
     <main className="page-shell">
       <header className="hero-section">
-        <p className="eyebrow">Travelling • Coding • Running</p>
-        <h1>Hi, I’m Vaidas</h1>
-      </header>
-
-      <section className="content-section about-section">
-        <div className="section-heading">
-          <p className="section-kicker">About Me</p>
-          <h2>Life is better when you keep exploring</h2>
+        <nav className="site-nav" aria-label="Main navigation">
+          <details className="archive-menu">
+            <summary className="nav-archive-link">Explore my archive <span className="archive-menu-chevron" aria-hidden="true" /></summary>
+            <div className="archive-menu-options">
+              <a href="#/jobs">Career <span aria-hidden="true">↗</span></a>
+              <a href="#/trips">Travels <span aria-hidden="true">↗</span></a>
+              <a href="#/runs">Running <span aria-hidden="true">↗</span></a>
+            </div>
+          </details>
+        </nav>
+        <div className="hero-copy">
+          <h1><span className="hero-heading-primary">Hi, I’m Vaidas<span className="hero-period">.</span></span></h1>
+          <div className="hero-interests" aria-label="Interests">
+            <span>✳ Travel</span>
+            <span>⌁ Running</span>
+            <span>✦ Coding</span>
+          </div>
         </div>
-      </section>
+
+        <div className="hero-visual" aria-label="A snapshot of Vaidas's travel, running, and hiking archive">
+          <div className="hero-orbit hero-orbit-one" />
+          <div className="hero-orbit hero-orbit-two" />
+          <div className="dashboard-card">
+            <div className="dashboard-stats">
+              <div><strong>{trips.length}</strong><span>TRIPS</span></div>
+              <div><strong>{runs.length}</strong><span>RUNS</span></div>
+              <div><strong>{hikes.length}</strong><span>HIKES</span></div>
+            </div>
+            <div className="dashboard-activities">
+              <p className="recent-label">LATEST ACTIVITIES</p>
+              <ul className="activity-list">
+                {latestActivities.map((activity) => (
+                  <li className="activity-item" key={`${activity.type}-${activity.key}`}>
+                    <span className="activity-icon" aria-hidden="true">{activity.icon}</span>
+                    <span className="activity-copy">
+                      <strong>{activity.title}</strong>
+                      <span>{activity.detail}</span>
+                    </span>
+                    <span className="activity-kind">{activity.type}</span>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          </div>
+        </div>
+      </header>
 
       {reviewDataReady && reviewYears.length > 0 && (
         <section className="content-section year-review-index">
@@ -52,7 +117,7 @@ export function HomePage({ jobsResource, hikesResource, runsResource, tripsResou
           <nav className="year-review-links" aria-label="Year-in-review pages">
             {reviewYears.map((year) => (
               <a className="year-review-link" href={`#/years/${year}`} key={year}>
-                {year}
+                <span>{year}</span><span aria-hidden="true">↗</span>
               </a>
             ))}
           </nav>

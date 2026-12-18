@@ -82,9 +82,12 @@ export function CollectionSection<T>({
   }
 
   return (
-    <section className="content-section collection-section">
+    <section className="content-section collection-section" id={title.toLowerCase().replace(/\s+/g, '-')}>
       <div className="section-heading section-heading-with-link">
-        <p className="section-kicker">{title}</p>
+        <div>
+          <p className="section-kicker">From the archive</p>
+          <h2 className="collection-title">{title}</h2>
+        </div>
         {href && actionLabel && (
           <a className="see-all-link" href={href}>{actionLabel}</a>
         )}
