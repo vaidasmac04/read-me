@@ -75,7 +75,8 @@ export function YearReviewPage({ year, hikesResource, runsResource, tripsResourc
                 href={`#/years/${availableYear}`}
                 key={availableYear}
               >
-                {availableYear}
+                <span>{availableYear}</span>
+                <span aria-hidden="true">↗</span>
               </a>
             ))}
           </nav>
