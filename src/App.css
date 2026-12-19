@@ -1462,6 +1462,7 @@
 
 .year-review-glance-header {
   margin-bottom: 26px;
+  text-align: center;
 }
 
 .year-review-glance-kicker {
@@ -1491,11 +1492,13 @@
 .year-review-metrics > div {
   display: grid;
   min-width: 0;
+  justify-items: center;
   gap: 8px;
   padding: 16px;
   border: 1px solid rgba(255, 255, 255, 0.1);
   border-radius: 16px;
   background: rgba(255, 255, 255, 0.07);
+  text-align: center;
 }
 
 .year-review-metrics dt {
@@ -1527,12 +1530,14 @@
 .year-review-highlight {
   display: grid;
   min-width: 0;
+  justify-items: center;
   gap: 7px;
   padding: 18px;
   border: 1px solid rgba(255, 255, 255, 0.13);
   border-radius: 18px;
   background: rgba(255, 255, 255, 0.94);
   color: var(--ink);
+  text-align: center;
 }
 
 .year-review-highlight p {
@@ -1560,6 +1565,10 @@
 .year-review-links {
   justify-content: flex-end;
   gap: 9px;
+}
+
+.year-review-links.year-review-navigation {
+  justify-content: center;
 }
 
 .year-review-link {
@@ -1863,6 +1872,12 @@
 
   .year-review-metrics {
     grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .year-review-metrics > div:last-child:nth-child(odd) {
+    grid-column: 1 / -1;
+    width: calc((100% - 10px) / 2);
+    justify-self: center;
   }
 
   .year-review-highlight-grid {
