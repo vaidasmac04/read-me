@@ -11,7 +11,7 @@ import { PlacesVisited } from '../components/PlacesVisited'
 import { RunCards } from '../components/RunCards'
 import { TripCards } from '../components/TripCards'
 import { sortHikesByDate, sortRunsByDate, sortTripsByDate } from '../utils/collectionSorting'
-import { formatKilometers } from '../utils/dateFormatting'
+import { formatDate, formatKilometers, getDateRangeDurationDays } from '../utils/dateFormatting'
 import { getHikeStatistics, getRunBestResults, getRunStatistics, getTripStatistics } from '../utils/collectionStatistics'
 import { getAvailableReviewYears, getYearReviewData } from '../utils/yearReview'
 
@@ -51,6 +51,45 @@ export function YearReviewPage({ year, hikesResource, runsResource, tripsResourc
   const yearRuns = sortRunsByDate(review.runs)
   const trainingRuns = yearRuns.filter((run) => run.type === 'training')
   const raceRuns = yearRuns.filter((run) => run.type === 'race')
+  const longestHike = review.hikes.reduce<(typeof review.hikes)[number] | null>(
+    (longest, hike) => !longest || hike.distanceKm > longest.distanceKm ? hike : longest,
+    null,
+  )
+  const longestRun = review.runs.reduce<(typeof review.runs)[number] | null>(
+    (longest, run) => !longest || run.distanceKm > longest.distanceKm ? run : longest,
+    null,
+  )
+  const longestTrip = review.trips.reduce<{
+    trip: (typeof review.trips)[number]
+    durationDays: number
+  } | null>((longest, trip) => {
+    const durationDays = getDateRangeDurationDays(trip.fromDate, trip.toDate)
+    if (durationDays === null || (longest && durationDays <= longest.durationDays)) return longest
+    return { trip, durationDays }
+  }, null)
+  const highlights = [
+    {
+      label: 'Longest hike',
+      value: longestHike ? `${formatKilometers(longestHike.distanceKm)} km` : '—',
+      detail: longestHike
+        ? `${longestHike.title} · ${longestHike.city}, ${longestHike.country}`
+        : `No hikes recorded in ${year}`,
+    },
+    {
+      label: 'Longest run',
+      value: longestRun ? `${formatKilometers(longestRun.distanceKm)} km` : '—',
+      detail: longestRun
+        ? `${longestRun.name ?? longestRun.distanceName ?? 'Run'} · ${formatDate(longestRun.date)}`
+        : `No runs recorded in ${year}`,
+    },
+    {
+      label: 'Longest trip',
+      value: longestTrip ? `${longestTrip.durationDays} days` : '—',
+      detail: longestTrip
+        ? `${longestTrip.trip.country.join(' · ')}${longestTrip.trip.title ? ` · ${longestTrip.trip.title}` : ''}`
+        : `No dated trips recorded in ${year}`,
+    },
+  ]
 
   return (
     <main className="page-shell archive-page year-review-page">
@@ -81,17 +120,37 @@ export function YearReviewPage({ year, hikesResource, runsResource, tripsResourc
             ))}
           </nav>
 
-          <CollectionStatistics
-            label={`${year} overview`}
-            heading="At a glance"
-            statistics={[
-              { label: 'Trips', value: review.trips.length },
-              { label: 'Countries', value: review.countries.length },
-              { label: 'Cities', value: review.cities.length },
-              { label: 'Hiking distance', value: `${formatKilometers(review.hikingDistanceKm)} km` },
-              { label: 'Running distance', value: `${formatKilometers(review.runningDistanceKm)} km` },
-            ]}
-          />
+          <section className="year-review-glance" aria-labelledby="year-review-glance-title">
+            <header className="year-review-glance-header">
+              <p className="year-review-glance-kicker">{year} · THE HIGHLIGHTS</p>
+              <h2 id="year-review-glance-title">At a glance</h2>
+            </header>
+            <dl className="year-review-metrics">
+              {[
+                { label: 'Trips', value: review.trips.length },
+                { label: 'Countries', value: review.countries.length },
+                { label: 'Cities', value: review.cities.length },
+                { label: 'Hiking distance', value: `${formatKilometers(review.hikingDistanceKm)} km` },
+                { label: 'Running distance', value: `${formatKilometers(review.runningDistanceKm)} km` },
+              ].map((statistic) => (
+                <div key={statistic.label}>
+                  <dt>{statistic.label}</dt>
+                  <dd>{statistic.value}</dd>
+                </div>
+              ))}
+            </dl>
+            <div className="year-review-highlights">
+              <div className="year-review-highlight-grid">
+                {highlights.map((highlight) => (
+                  <article className="year-review-highlight" key={highlight.label}>
+                    <p>{highlight.label}</p>
+                    <strong>{highlight.value}</strong>
+                    <span className="year-review-highlight-detail">{highlight.detail}</span>
+                  </article>
+                ))}
+              </div>
+            </div>
+          </section>
 
           {review.trips.length > 0 && (
             <YearReviewSection kicker="Travel" title="Trips">
