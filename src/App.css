@@ -1462,6 +1462,10 @@
   margin-bottom: 24px;
 }
 
+.section-heading-with-link .section-kicker {
+  margin-bottom: 10px;
+}
+
 .collection-title {
   margin: 0;
   color: var(--ink);
