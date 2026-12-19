@@ -89,7 +89,9 @@ export function CollectionSection<T>({
           <h2 className="collection-title">{title}</h2>
         </div>
         {href && actionLabel && (
-          <a className="see-all-link" href={href}>{actionLabel}</a>
+          <a className="see-all-link" href={href}>
+            {actionLabel} <span aria-hidden="true">↗</span>
+          </a>
         )}
       </div>
       {beforeContent}

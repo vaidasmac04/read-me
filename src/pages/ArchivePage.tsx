@@ -31,7 +31,7 @@ function ArchiveLayout({ title, children }: { title: string; children: ReactNode
   return (
     <main className="page-shell archive-page">
       <header className="archive-header">
-        <a className="back-home-link" href="#/">Back home</a>
+        <a className="back-home-link" href="#/">Back home <span aria-hidden="true">↗</span></a>
         <p className="section-kicker">Archive</p>
         <h1>All {title}</h1>
       </header>

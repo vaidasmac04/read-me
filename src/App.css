@@ -51,20 +51,6 @@
   margin: 0;
 }
 
-.see-all-link,
-.back-home-link {
-  color: #69513f;
-  font-size: 0.9rem;
-  font-weight: 700;
-  text-decoration-thickness: 1px;
-  text-underline-offset: 4px;
-}
-
-.see-all-link:hover,
-.back-home-link:hover {
-  color: #201812;
-}
-
 .archive-header {
   margin-bottom: 32px;
   padding: 12px 8px 28px;
@@ -128,30 +114,61 @@
   display: inline-flex;
   justify-self: end;
   overflow: hidden;
-  border: 1px solid #d9cbbb;
-  border-radius: 6px;
+  border-radius: 999px;
 }
 
 .collection-card-limit-controls button {
-  padding: 6px 12px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 42px;
+  padding: 10px 16px;
   border: 0;
-  border-right: 1px solid #d9cbbb;
-  background: #fffdfb;
-  color: #564a43;
+  border-radius: 999px;
+  background: var(--ink);
+  color: #fff;
   font: inherit;
+  font-size: 0.83rem;
+  font-weight: 650;
+  line-height: 1;
   cursor: pointer;
+  transition: transform 180ms ease, background 180ms ease, box-shadow 180ms ease;
 }
 
-.collection-card-limit-controls button[aria-expanded="true"] {
-  background: #3f684f;
-  color: #fffdfb;
+.collection-card-limit-controls button .collection-card-limit-label {
+  display: block;
+  line-height: 1;
+  transform: translateY(-1px);
+}
+
+.collection-card-limit-controls button .collection-card-limit-chevron {
+  display: block;
+  width: 12px;
+  height: 12px;
+  flex: 0 0 12px;
+  overflow: visible;
+  fill: none;
+  stroke: #ff9a79;
+  stroke-width: 1.5;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  transition: transform 180ms ease;
+}
+
+.collection-card-limit-controls button[aria-expanded="true"] .collection-card-limit-chevron {
+  transform: rotate(180deg);
+}
+
+.collection-card-limit-controls button:hover {
+  transform: translateY(-2px);
+  background: #3a3b42;
+  box-shadow: 0 10px 24px rgba(36, 37, 41, 0.16);
 }
 
 .collection-card-limit-controls button:focus-visible {
-  position: relative;
-  z-index: 1;
-  outline: 2px solid #3f684f;
-  outline-offset: -2px;
+  outline: 3px solid rgba(237, 115, 78, 0.7);
+  outline-offset: 3px;
 }
 
 .collection-statistics > .collection-statistics {
@@ -1068,6 +1085,7 @@
   align-items: center;
   justify-content: center;
   gap: 12px;
+  line-height: 1;
   border-radius: 999px;
   background: var(--ink);
   color: #fff;
@@ -1477,16 +1495,34 @@
 
 .see-all-link,
 .back-home-link {
-  color: #686770;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 42px;
+  padding: 10px 16px;
+  line-height: 1;
+  border-radius: 999px;
+  background: var(--ink);
+  color: #fff;
   font-size: 0.83rem;
   font-weight: 650;
   text-decoration: none;
-  transition: color 160ms ease;
+  white-space: nowrap;
+  transition: transform 180ms ease, background 180ms ease, box-shadow 180ms ease;
+}
+
+.see-all-link span,
+.back-home-link span {
+  color: #ff9a79;
+  font-size: 1rem;
 }
 
 .see-all-link:hover,
 .back-home-link:hover {
-  color: var(--orange);
+  transform: translateY(-2px);
+  background: #3a3b42;
+  box-shadow: 0 10px 24px rgba(36, 37, 41, 0.16);
 }
 
 .collection-carousel-button {

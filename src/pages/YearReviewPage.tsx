@@ -55,7 +55,7 @@ export function YearReviewPage({ year, hikesResource, runsResource, tripsResourc
   return (
     <main className="page-shell archive-page year-review-page">
       <header className="archive-header">
-        <a className="back-home-link" href="#/">Back home</a>
+        <a className="back-home-link" href="#/">Back home <span aria-hidden="true">↗</span></a>
         <p className="section-kicker">Year in review</p>
         <h1>{year}</h1>
       </header>

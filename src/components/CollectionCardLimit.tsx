@@ -20,7 +20,16 @@ export function CollectionCardLimit<T>({
           aria-label={`${isExpanded ? 'Collapse' : 'Expand'} ${label}`}
           onClick={() => setIsExpanded((expanded) => !expanded)}
         >
-          {isExpanded ? 'Collapse' : 'Expand'}
+          <span className="collection-card-limit-label">{isExpanded ? 'Collapse' : 'Expand'}</span>
+          <svg
+            className="collection-card-limit-chevron"
+            viewBox="0 0 12 12"
+            width="12"
+            height="12"
+            aria-hidden="true"
+          >
+            <path d="M3 4.5 L6 7.5 L9 4.5" />
+          </svg>
         </button>
       </div>
       {children(items)}
