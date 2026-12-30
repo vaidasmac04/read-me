@@ -10,11 +10,12 @@ Prepare a suggested title and description for a pull request. Do not create, edi
 
 ## Procedure
 
-1. Determine the requested scope. If the user names specific changes, use only those. Otherwise summarize all changes intended for the pull request.
-2. Inspect `git status`, staged and unstaged diffs, and the contents of relevant untracked files. Do not include ignored files, committed history, or unrelated work. If the intended scope is unclear, ask the user to clarify before summarizing.
-3. Identify the problem or goal and the significant implementation changes. Do not invent motivation or behavior.
-4. Write a concise, specific title that describes the outcome. Use the repository's documented conventions if present; otherwise do not assume a title format. Keep the title to one line.
-5. Write a scannable description using only these sections:
+1. Determine the requested scope. If the user names specific changes, use only those. Otherwise summarize all changes on the current branch relative to `main`.
+2. Inspect the current branch and compare its full committed change set against `main` using `git log main..HEAD` and `git diff main...HEAD`. Also inspect `git status`, staged and unstaged diffs, and relevant untracked files; include working-tree changes only when they are intended for the pull request. Do not include ignored files, changes already in `main`, or unrelated work. If `main` or a merge base is unavailable, state that limitation and ask before assuming a different base.
+3. If the user narrows the requested scope, use only that scope. Otherwise include all intended branch changes, not just the latest commit or currently modified files.
+4. Identify the problem or goal and the significant implementation changes. Do not invent motivation or behavior.
+5. Write a concise, specific title that describes the outcome. Use the repository's documented conventions if present; otherwise do not assume a title format. Keep the title to one line.
+6. Write a scannable description using only these sections:
 
    ```md
    ## Summary
@@ -25,4 +26,4 @@ Prepare a suggested title and description for a pull request. Do not create, edi
    ```
 
    Keep both sections concise and omit unrelated details.
-6. Present the title and description in a copy-ready format. Do not create a branch, commit changes, or perform any GitHub actions.
+7. Present the title and description in a copy-ready format. Do not create a branch, commit changes, or perform any GitHub actions.
