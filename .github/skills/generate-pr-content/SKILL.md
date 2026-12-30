@@ -26,4 +26,4 @@ Prepare a suggested title and description for a pull request. Do not create, edi
    ```
 
    Keep both sections concise and omit unrelated details.
-7. Present the title and description in a copy-ready format. Do not create a branch, commit changes, or perform any GitHub actions.
+7. Present the title on its own line, followed by a fenced Markdown block containing only the PR description with `## Summary` and `## Changes`. The contents of the block must be ready to paste verbatim into the PR description. Do not put labels, explanations, or the title inside the block. Do not create a branch, commit changes, or perform any GitHub actions.
